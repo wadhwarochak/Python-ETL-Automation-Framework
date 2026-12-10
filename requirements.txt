@@ -1,0 +1,6 @@
+pandas
+sqlalchemy
+pymysql
+pyyaml
+pytest
+python-dotenv
