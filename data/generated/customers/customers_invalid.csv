@@ -1,0 +1,3 @@
+customer_id,customer_name,email,phone,city,country
+900001,,invalid@example.com,9876543210,Ambala,India
+900002,Invalid Email Customer,not-an-email,9876543210,Delhi,India

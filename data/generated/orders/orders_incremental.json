@@ -1,0 +1,5892 @@
+[
+    {
+        "order_id": 12001,
+        "user_id": 287,
+        "total_amount": 280398.48,
+        "discounted_total": 246684.68,
+        "total_products": 3,
+        "total_quantity": 10,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5028,
+                "product_title": "Product 5028",
+                "quantity": 4,
+                "unit_price": 42142.25,
+                "total_amount": 168569.0,
+                "discount_percentage": 20,
+                "discounted_total": 134855.2
+            },
+            {
+                "line_number": 2,
+                "product_id": 5236,
+                "product_title": "Product 5236",
+                "quantity": 4,
+                "unit_price": 4974.52,
+                "total_amount": 19898.08,
+                "discount_percentage": 0,
+                "discounted_total": 19898.08
+            },
+            {
+                "line_number": 3,
+                "product_id": 5225,
+                "product_title": "Product 5225",
+                "quantity": 2,
+                "unit_price": 45965.7,
+                "total_amount": 91931.4,
+                "discount_percentage": 0,
+                "discounted_total": 91931.4
+            }
+        ]
+    },
+    {
+        "order_id": 12002,
+        "user_id": 350,
+        "total_amount": 85465.46,
+        "discounted_total": 76637.54,
+        "total_products": 2,
+        "total_quantity": 5,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5287,
+                "product_title": "Product 5287",
+                "quantity": 3,
+                "unit_price": 19617.6,
+                "total_amount": 58852.8,
+                "discount_percentage": 15,
+                "discounted_total": 50024.88
+            },
+            {
+                "line_number": 2,
+                "product_id": 5030,
+                "product_title": "Product 5030",
+                "quantity": 2,
+                "unit_price": 13306.33,
+                "total_amount": 26612.66,
+                "discount_percentage": 0,
+                "discounted_total": 26612.66
+            }
+        ]
+    },
+    {
+        "order_id": 12003,
+        "user_id": 252,
+        "total_amount": 75896.1,
+        "discounted_total": 68187.86,
+        "total_products": 2,
+        "total_quantity": 6,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5034,
+                "product_title": "Product 5034",
+                "quantity": 5,
+                "unit_price": 14941.95,
+                "total_amount": 74709.75,
+                "discount_percentage": 10,
+                "discounted_total": 67238.78
+            },
+            {
+                "line_number": 2,
+                "product_id": 5142,
+                "product_title": "Product 5142",
+                "quantity": 1,
+                "unit_price": 1186.35,
+                "total_amount": 1186.35,
+                "discount_percentage": 20,
+                "discounted_total": 949.08
+            }
+        ]
+    },
+    {
+        "order_id": 12004,
+        "user_id": 357,
+        "total_amount": 158450.63,
+        "discounted_total": 130746.31,
+        "total_products": 2,
+        "total_quantity": 5,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5069,
+                "product_title": "Product 5069",
+                "quantity": 2,
+                "unit_price": 39858.07,
+                "total_amount": 79716.14,
+                "discount_percentage": 15,
+                "discounted_total": 67758.72
+            },
+            {
+                "line_number": 2,
+                "product_id": 5203,
+                "product_title": "Product 5203",
+                "quantity": 3,
+                "unit_price": 26244.83,
+                "total_amount": 78734.49,
+                "discount_percentage": 20,
+                "discounted_total": 62987.59
+            }
+        ]
+    },
+    {
+        "order_id": 12005,
+        "user_id": 162,
+        "total_amount": 361619.77,
+        "discounted_total": 318466.18,
+        "total_products": 3,
+        "total_quantity": 14,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5156,
+                "product_title": "Product 5156",
+                "quantity": 5,
+                "unit_price": 9505.17,
+                "total_amount": 47525.85,
+                "discount_percentage": 20,
+                "discounted_total": 38020.68
+            },
+            {
+                "line_number": 2,
+                "product_id": 5170,
+                "product_title": "Product 5170",
+                "quantity": 4,
+                "unit_price": 48617.28,
+                "total_amount": 194469.12,
+                "discount_percentage": 5,
+                "discounted_total": 184745.66
+            },
+            {
+                "line_number": 3,
+                "product_id": 5120,
+                "product_title": "Product 5120",
+                "quantity": 5,
+                "unit_price": 23924.96,
+                "total_amount": 119624.8,
+                "discount_percentage": 20,
+                "discounted_total": 95699.84
+            }
+        ]
+    },
+    {
+        "order_id": 12006,
+        "user_id": 62,
+        "total_amount": 126426.75,
+        "discounted_total": 101141.4,
+        "total_products": 1,
+        "total_quantity": 3,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5028,
+                "product_title": "Product 5028",
+                "quantity": 3,
+                "unit_price": 42142.25,
+                "total_amount": 126426.75,
+                "discount_percentage": 20,
+                "discounted_total": 101141.4
+            }
+        ]
+    },
+    {
+        "order_id": 12007,
+        "user_id": 374,
+        "total_amount": 61597.05,
+        "discounted_total": 52357.49,
+        "total_products": 1,
+        "total_quantity": 5,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5033,
+                "product_title": "Product 5033",
+                "quantity": 5,
+                "unit_price": 12319.41,
+                "total_amount": 61597.05,
+                "discount_percentage": 15,
+                "discounted_total": 52357.49
+            }
+        ]
+    },
+    {
+        "order_id": 12008,
+        "user_id": 397,
+        "total_amount": 68182.96,
+        "discounted_total": 54546.37,
+        "total_products": 1,
+        "total_quantity": 2,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5100,
+                "product_title": "Product 5100",
+                "quantity": 2,
+                "unit_price": 34091.48,
+                "total_amount": 68182.96,
+                "discount_percentage": 20,
+                "discounted_total": 54546.37
+            }
+        ]
+    },
+    {
+        "order_id": 12009,
+        "user_id": 374,
+        "total_amount": 17383.54,
+        "discounted_total": 14776.01,
+        "total_products": 1,
+        "total_quantity": 1,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5093,
+                "product_title": "Product 5093",
+                "quantity": 1,
+                "unit_price": 17383.54,
+                "total_amount": 17383.54,
+                "discount_percentage": 15,
+                "discounted_total": 14776.01
+            }
+        ]
+    },
+    {
+        "order_id": 12010,
+        "user_id": 485,
+        "total_amount": 48617.28,
+        "discounted_total": 48617.28,
+        "total_products": 1,
+        "total_quantity": 1,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5170,
+                "product_title": "Product 5170",
+                "quantity": 1,
+                "unit_price": 48617.28,
+                "total_amount": 48617.28,
+                "discount_percentage": 0,
+                "discounted_total": 48617.28
+            }
+        ]
+    },
+    {
+        "order_id": 12011,
+        "user_id": 434,
+        "total_amount": 207123.04,
+        "discounted_total": 195386.09,
+        "total_products": 2,
+        "total_quantity": 8,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5294,
+                "product_title": "Product 5294",
+                "quantity": 4,
+                "unit_price": 3452.0,
+                "total_amount": 13808.0,
+                "discount_percentage": 15,
+                "discounted_total": 11736.8
+            },
+            {
+                "line_number": 2,
+                "product_id": 5199,
+                "product_title": "Product 5199",
+                "quantity": 4,
+                "unit_price": 48328.76,
+                "total_amount": 193315.04,
+                "discount_percentage": 5,
+                "discounted_total": 183649.29
+            }
+        ]
+    },
+    {
+        "order_id": 12012,
+        "user_id": 451,
+        "total_amount": 140894.25,
+        "discounted_total": 125368.94,
+        "total_products": 2,
+        "total_quantity": 5,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5094,
+                "product_title": "Product 5094",
+                "quantity": 3,
+                "unit_price": 37392.19,
+                "total_amount": 112176.57,
+                "discount_percentage": 10,
+                "discounted_total": 100958.91
+            },
+            {
+                "line_number": 2,
+                "product_id": 5050,
+                "product_title": "Product 5050",
+                "quantity": 2,
+                "unit_price": 14358.84,
+                "total_amount": 28717.68,
+                "discount_percentage": 15,
+                "discounted_total": 24410.03
+            }
+        ]
+    },
+    {
+        "order_id": 12013,
+        "user_id": 117,
+        "total_amount": 208114.94,
+        "discounted_total": 196970.98,
+        "total_products": 2,
+        "total_quantity": 6,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5256,
+                "product_title": "Product 5256",
+                "quantity": 2,
+                "unit_price": 7382.15,
+                "total_amount": 14764.3,
+                "discount_percentage": 10,
+                "discounted_total": 13287.87
+            },
+            {
+                "line_number": 2,
+                "product_id": 5047,
+                "product_title": "Product 5047",
+                "quantity": 4,
+                "unit_price": 48337.66,
+                "total_amount": 193350.64,
+                "discount_percentage": 5,
+                "discounted_total": 183683.11
+            }
+        ]
+    },
+    {
+        "order_id": 12014,
+        "user_id": 11,
+        "total_amount": 296270.23,
+        "discounted_total": 275029.17,
+        "total_products": 2,
+        "total_quantity": 9,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5042,
+                "product_title": "Product 5042",
+                "quantity": 4,
+                "unit_price": 20964.92,
+                "total_amount": 83859.68,
+                "discount_percentage": 0,
+                "discounted_total": 83859.68
+            },
+            {
+                "line_number": 2,
+                "product_id": 5174,
+                "product_title": "Product 5174",
+                "quantity": 5,
+                "unit_price": 42482.11,
+                "total_amount": 212410.55,
+                "discount_percentage": 10,
+                "discounted_total": 191169.49
+            }
+        ]
+    },
+    {
+        "order_id": 12015,
+        "user_id": 3,
+        "total_amount": 305519.91,
+        "discounted_total": 305519.91,
+        "total_products": 3,
+        "total_quantity": 10,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5032,
+                "product_title": "Product 5032",
+                "quantity": 3,
+                "unit_price": 27324.32,
+                "total_amount": 81972.96,
+                "discount_percentage": 0,
+                "discounted_total": 81972.96
+            },
+            {
+                "line_number": 2,
+                "product_id": 5286,
+                "product_title": "Product 5286",
+                "quantity": 2,
+                "unit_price": 34414.45,
+                "total_amount": 68828.9,
+                "discount_percentage": 0,
+                "discounted_total": 68828.9
+            },
+            {
+                "line_number": 3,
+                "product_id": 5031,
+                "product_title": "Product 5031",
+                "quantity": 5,
+                "unit_price": 30943.61,
+                "total_amount": 154718.05,
+                "discount_percentage": 0,
+                "discounted_total": 154718.05
+            }
+        ]
+    },
+    {
+        "order_id": 12016,
+        "user_id": 440,
+        "total_amount": 50223.0,
+        "discounted_total": 41032.22,
+        "total_products": 2,
+        "total_quantity": 6,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5197,
+                "product_title": "Product 5197",
+                "quantity": 1,
+                "unit_price": 41684.8,
+                "total_amount": 41684.8,
+                "discount_percentage": 20,
+                "discounted_total": 33347.84
+            },
+            {
+                "line_number": 2,
+                "product_id": 5157,
+                "product_title": "Product 5157",
+                "quantity": 5,
+                "unit_price": 1707.64,
+                "total_amount": 8538.2,
+                "discount_percentage": 10,
+                "discounted_total": 7684.38
+            }
+        ]
+    },
+    {
+        "order_id": 12017,
+        "user_id": 256,
+        "total_amount": 27491.06,
+        "discounted_total": 21992.85,
+        "total_products": 1,
+        "total_quantity": 2,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5089,
+                "product_title": "Product 5089",
+                "quantity": 2,
+                "unit_price": 13745.53,
+                "total_amount": 27491.06,
+                "discount_percentage": 20,
+                "discounted_total": 21992.85
+            }
+        ]
+    },
+    {
+        "order_id": 12018,
+        "user_id": 50,
+        "total_amount": 78949.86,
+        "discounted_total": 71054.87,
+        "total_products": 1,
+        "total_quantity": 2,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5275,
+                "product_title": "Product 5275",
+                "quantity": 2,
+                "unit_price": 39474.93,
+                "total_amount": 78949.86,
+                "discount_percentage": 10,
+                "discounted_total": 71054.87
+            }
+        ]
+    },
+    {
+        "order_id": 12019,
+        "user_id": 16,
+        "total_amount": 119246.88,
+        "discounted_total": 96787.34,
+        "total_products": 3,
+        "total_quantity": 6,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5080,
+                "product_title": "Product 5080",
+                "quantity": 2,
+                "unit_price": 10446.35,
+                "total_amount": 20892.7,
+                "discount_percentage": 15,
+                "discounted_total": 17758.8
+            },
+            {
+                "line_number": 2,
+                "product_id": 5192,
+                "product_title": "Product 5192",
+                "quantity": 2,
+                "unit_price": 45725.09,
+                "total_amount": 91450.18,
+                "discount_percentage": 20,
+                "discounted_total": 73160.14
+            },
+            {
+                "line_number": 3,
+                "product_id": 5294,
+                "product_title": "Product 5294",
+                "quantity": 2,
+                "unit_price": 3452.0,
+                "total_amount": 6904.0,
+                "discount_percentage": 15,
+                "discounted_total": 5868.4
+            }
+        ]
+    },
+    {
+        "order_id": 12020,
+        "user_id": 266,
+        "total_amount": 162578.51,
+        "discounted_total": 140250.18,
+        "total_products": 3,
+        "total_quantity": 6,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5020,
+                "product_title": "Product 5020",
+                "quantity": 3,
+                "unit_price": 25953.3,
+                "total_amount": 77859.9,
+                "discount_percentage": 10,
+                "discounted_total": 70073.91
+            },
+            {
+                "line_number": 2,
+                "product_id": 5276,
+                "product_title": "Product 5276",
+                "quantity": 1,
+                "unit_price": 24013.81,
+                "total_amount": 24013.81,
+                "discount_percentage": 10,
+                "discounted_total": 21612.43
+            },
+            {
+                "line_number": 3,
+                "product_id": 5062,
+                "product_title": "Product 5062",
+                "quantity": 2,
+                "unit_price": 30352.4,
+                "total_amount": 60704.8,
+                "discount_percentage": 20,
+                "discounted_total": 48563.84
+            }
+        ]
+    },
+    {
+        "order_id": 12021,
+        "user_id": 309,
+        "total_amount": 152865.8,
+        "discounted_total": 145222.51,
+        "total_products": 1,
+        "total_quantity": 4,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5052,
+                "product_title": "Product 5052",
+                "quantity": 4,
+                "unit_price": 38216.45,
+                "total_amount": 152865.8,
+                "discount_percentage": 5,
+                "discounted_total": 145222.51
+            }
+        ]
+    },
+    {
+        "order_id": 12022,
+        "user_id": 426,
+        "total_amount": 37102.24,
+        "discounted_total": 29681.79,
+        "total_products": 1,
+        "total_quantity": 4,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5173,
+                "product_title": "Product 5173",
+                "quantity": 4,
+                "unit_price": 9275.56,
+                "total_amount": 37102.24,
+                "discount_percentage": 20,
+                "discounted_total": 29681.79
+            }
+        ]
+    },
+    {
+        "order_id": 12023,
+        "user_id": 188,
+        "total_amount": 195269.42,
+        "discounted_total": 194915.32,
+        "total_products": 2,
+        "total_quantity": 8,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5230,
+                "product_title": "Product 5230",
+                "quantity": 5,
+                "unit_price": 37637.5,
+                "total_amount": 188187.5,
+                "discount_percentage": 0,
+                "discounted_total": 188187.5
+            },
+            {
+                "line_number": 2,
+                "product_id": 5060,
+                "product_title": "Product 5060",
+                "quantity": 3,
+                "unit_price": 2360.64,
+                "total_amount": 7081.92,
+                "discount_percentage": 5,
+                "discounted_total": 6727.82
+            }
+        ]
+    },
+    {
+        "order_id": 12024,
+        "user_id": 407,
+        "total_amount": 114746.32,
+        "discounted_total": 109009.0,
+        "total_products": 1,
+        "total_quantity": 4,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5123,
+                "product_title": "Product 5123",
+                "quantity": 4,
+                "unit_price": 28686.58,
+                "total_amount": 114746.32,
+                "discount_percentage": 5,
+                "discounted_total": 109009.0
+            }
+        ]
+    },
+    {
+        "order_id": 12025,
+        "user_id": 435,
+        "total_amount": 286655.86,
+        "discounted_total": 279548.95,
+        "total_products": 2,
+        "total_quantity": 6,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5022,
+                "product_title": "Product 5022",
+                "quantity": 1,
+                "unit_price": 47379.41,
+                "total_amount": 47379.41,
+                "discount_percentage": 15,
+                "discounted_total": 40272.5
+            },
+            {
+                "line_number": 2,
+                "product_id": 5184,
+                "product_title": "Product 5184",
+                "quantity": 5,
+                "unit_price": 47855.29,
+                "total_amount": 239276.45,
+                "discount_percentage": 0,
+                "discounted_total": 239276.45
+            }
+        ]
+    },
+    {
+        "order_id": 12026,
+        "user_id": 330,
+        "total_amount": 452147.19,
+        "discounted_total": 361717.75,
+        "total_products": 3,
+        "total_quantity": 14,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5047,
+                "product_title": "Product 5047",
+                "quantity": 5,
+                "unit_price": 48337.66,
+                "total_amount": 241688.3,
+                "discount_percentage": 20,
+                "discounted_total": 193350.64
+            },
+            {
+                "line_number": 2,
+                "product_id": 5165,
+                "product_title": "Product 5165",
+                "quantity": 5,
+                "unit_price": 40937.29,
+                "total_amount": 204686.45,
+                "discount_percentage": 20,
+                "discounted_total": 163749.16
+            },
+            {
+                "line_number": 3,
+                "product_id": 5270,
+                "product_title": "Product 5270",
+                "quantity": 4,
+                "unit_price": 1443.11,
+                "total_amount": 5772.44,
+                "discount_percentage": 20,
+                "discounted_total": 4617.95
+            }
+        ]
+    },
+    {
+        "order_id": 12027,
+        "user_id": 230,
+        "total_amount": 140207.04,
+        "discounted_total": 133196.69,
+        "total_products": 1,
+        "total_quantity": 3,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5145,
+                "product_title": "Product 5145",
+                "quantity": 3,
+                "unit_price": 46735.68,
+                "total_amount": 140207.04,
+                "discount_percentage": 5,
+                "discounted_total": 133196.69
+            }
+        ]
+    },
+    {
+        "order_id": 12028,
+        "user_id": 223,
+        "total_amount": 26944.76,
+        "discounted_total": 22903.05,
+        "total_products": 1,
+        "total_quantity": 4,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5150,
+                "product_title": "Product 5150",
+                "quantity": 4,
+                "unit_price": 6736.19,
+                "total_amount": 26944.76,
+                "discount_percentage": 15,
+                "discounted_total": 22903.05
+            }
+        ]
+    },
+    {
+        "order_id": 12029,
+        "user_id": 288,
+        "total_amount": 61357.38,
+        "discounted_total": 52886.93,
+        "total_products": 2,
+        "total_quantity": 2,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5043,
+                "product_title": "Product 5043",
+                "quantity": 1,
+                "unit_price": 46694.2,
+                "total_amount": 46694.2,
+                "discount_percentage": 15,
+                "discounted_total": 39690.07
+            },
+            {
+                "line_number": 2,
+                "product_id": 5252,
+                "product_title": "Product 5252",
+                "quantity": 1,
+                "unit_price": 14663.18,
+                "total_amount": 14663.18,
+                "discount_percentage": 10,
+                "discounted_total": 13196.86
+            }
+        ]
+    },
+    {
+        "order_id": 12030,
+        "user_id": 426,
+        "total_amount": 94089.12,
+        "discounted_total": 84509.44,
+        "total_products": 2,
+        "total_quantity": 5,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5200,
+                "product_title": "Product 5200",
+                "quantity": 4,
+                "unit_price": 23095.37,
+                "total_amount": 92381.48,
+                "discount_percentage": 10,
+                "discounted_total": 83143.33
+            },
+            {
+                "line_number": 2,
+                "product_id": 5157,
+                "product_title": "Product 5157",
+                "quantity": 1,
+                "unit_price": 1707.64,
+                "total_amount": 1707.64,
+                "discount_percentage": 20,
+                "discounted_total": 1366.11
+            }
+        ]
+    },
+    {
+        "order_id": 12031,
+        "user_id": 457,
+        "total_amount": 12040.18,
+        "discounted_total": 10836.16,
+        "total_products": 1,
+        "total_quantity": 1,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5097,
+                "product_title": "Product 5097",
+                "quantity": 1,
+                "unit_price": 12040.18,
+                "total_amount": 12040.18,
+                "discount_percentage": 10,
+                "discounted_total": 10836.16
+            }
+        ]
+    },
+    {
+        "order_id": 12032,
+        "user_id": 198,
+        "total_amount": 215778.47,
+        "discounted_total": 214403.92,
+        "total_products": 3,
+        "total_quantity": 9,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5293,
+                "product_title": "Product 5293",
+                "quantity": 3,
+                "unit_price": 21964.48,
+                "total_amount": 65893.44,
+                "discount_percentage": 0,
+                "discounted_total": 65893.44
+            },
+            {
+                "line_number": 2,
+                "product_id": 5278,
+                "product_title": "Product 5278",
+                "quantity": 5,
+                "unit_price": 27227.9,
+                "total_amount": 136139.5,
+                "discount_percentage": 0,
+                "discounted_total": 136139.5
+            },
+            {
+                "line_number": 3,
+                "product_id": 5089,
+                "product_title": "Product 5089",
+                "quantity": 1,
+                "unit_price": 13745.53,
+                "total_amount": 13745.53,
+                "discount_percentage": 10,
+                "discounted_total": 12370.98
+            }
+        ]
+    },
+    {
+        "order_id": 12033,
+        "user_id": 422,
+        "total_amount": 10367.1,
+        "discounted_total": 10367.1,
+        "total_products": 1,
+        "total_quantity": 5,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5181,
+                "product_title": "Product 5181",
+                "quantity": 5,
+                "unit_price": 2073.42,
+                "total_amount": 10367.1,
+                "discount_percentage": 0,
+                "discounted_total": 10367.1
+            }
+        ]
+    },
+    {
+        "order_id": 12034,
+        "user_id": 235,
+        "total_amount": 234323.88,
+        "discounted_total": 217411.1,
+        "total_products": 3,
+        "total_quantity": 7,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5223,
+                "product_title": "Product 5223",
+                "quantity": 2,
+                "unit_price": 42281.96,
+                "total_amount": 84563.92,
+                "discount_percentage": 20,
+                "discounted_total": 67651.14
+            },
+            {
+                "line_number": 2,
+                "product_id": 5261,
+                "product_title": "Product 5261",
+                "quantity": 3,
+                "unit_price": 16677.64,
+                "total_amount": 50032.92,
+                "discount_percentage": 0,
+                "discounted_total": 50032.92
+            },
+            {
+                "line_number": 3,
+                "product_id": 5269,
+                "product_title": "Product 5269",
+                "quantity": 2,
+                "unit_price": 49863.52,
+                "total_amount": 99727.04,
+                "discount_percentage": 0,
+                "discounted_total": 99727.04
+            }
+        ]
+    },
+    {
+        "order_id": 12035,
+        "user_id": 366,
+        "total_amount": 24625.38,
+        "discounted_total": 24625.38,
+        "total_products": 1,
+        "total_quantity": 3,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5114,
+                "product_title": "Product 5114",
+                "quantity": 3,
+                "unit_price": 8208.46,
+                "total_amount": 24625.38,
+                "discount_percentage": 0,
+                "discounted_total": 24625.38
+            }
+        ]
+    },
+    {
+        "order_id": 12036,
+        "user_id": 328,
+        "total_amount": 52206.24,
+        "discounted_total": 41764.99,
+        "total_products": 1,
+        "total_quantity": 2,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5254,
+                "product_title": "Product 5254",
+                "quantity": 2,
+                "unit_price": 26103.12,
+                "total_amount": 52206.24,
+                "discount_percentage": 20,
+                "discounted_total": 41764.99
+            }
+        ]
+    },
+    {
+        "order_id": 12037,
+        "user_id": 91,
+        "total_amount": 118228.84,
+        "discounted_total": 116250.85,
+        "total_products": 3,
+        "total_quantity": 7,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5008,
+                "product_title": "Product 5008",
+                "quantity": 2,
+                "unit_price": 39705.45,
+                "total_amount": 79410.9,
+                "discount_percentage": 0,
+                "discounted_total": 79410.9
+            },
+            {
+                "line_number": 2,
+                "product_id": 5024,
+                "product_title": "Product 5024",
+                "quantity": 3,
+                "unit_price": 6346.0,
+                "total_amount": 19038.0,
+                "discount_percentage": 0,
+                "discounted_total": 19038.0
+            },
+            {
+                "line_number": 3,
+                "product_id": 5196,
+                "product_title": "Product 5196",
+                "quantity": 2,
+                "unit_price": 9889.97,
+                "total_amount": 19779.94,
+                "discount_percentage": 10,
+                "discounted_total": 17801.95
+            }
+        ]
+    },
+    {
+        "order_id": 12038,
+        "user_id": 307,
+        "total_amount": 45469.9,
+        "discounted_total": 44967.85,
+        "total_products": 2,
+        "total_quantity": 6,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5117,
+                "product_title": "Product 5117",
+                "quantity": 4,
+                "unit_price": 8857.2,
+                "total_amount": 35428.8,
+                "discount_percentage": 0,
+                "discounted_total": 35428.8
+            },
+            {
+                "line_number": 2,
+                "product_id": 5191,
+                "product_title": "Product 5191",
+                "quantity": 2,
+                "unit_price": 5020.55,
+                "total_amount": 10041.1,
+                "discount_percentage": 5,
+                "discounted_total": 9539.05
+            }
+        ]
+    },
+    {
+        "order_id": 12039,
+        "user_id": 364,
+        "total_amount": 89570.88,
+        "discounted_total": 71656.7,
+        "total_products": 1,
+        "total_quantity": 4,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5133,
+                "product_title": "Product 5133",
+                "quantity": 4,
+                "unit_price": 22392.72,
+                "total_amount": 89570.88,
+                "discount_percentage": 20,
+                "discounted_total": 71656.7
+            }
+        ]
+    },
+    {
+        "order_id": 12040,
+        "user_id": 432,
+        "total_amount": 239849.64,
+        "discounted_total": 214268.21,
+        "total_products": 3,
+        "total_quantity": 12,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5159,
+                "product_title": "Product 5159",
+                "quantity": 4,
+                "unit_price": 10383.47,
+                "total_amount": 41533.88,
+                "discount_percentage": 0,
+                "discounted_total": 41533.88
+            },
+            {
+                "line_number": 2,
+                "product_id": 5105,
+                "product_title": "Product 5105",
+                "quantity": 4,
+                "unit_price": 28749.25,
+                "total_amount": 114997.0,
+                "discount_percentage": 15,
+                "discounted_total": 97747.45
+            },
+            {
+                "line_number": 3,
+                "product_id": 5140,
+                "product_title": "Product 5140",
+                "quantity": 4,
+                "unit_price": 20829.69,
+                "total_amount": 83318.76,
+                "discount_percentage": 10,
+                "discounted_total": 74986.88
+            }
+        ]
+    },
+    {
+        "order_id": 12041,
+        "user_id": 6,
+        "total_amount": 13715.94,
+        "discounted_total": 10972.75,
+        "total_products": 1,
+        "total_quantity": 3,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5250,
+                "product_title": "Product 5250",
+                "quantity": 3,
+                "unit_price": 4571.98,
+                "total_amount": 13715.94,
+                "discount_percentage": 20,
+                "discounted_total": 10972.75
+            }
+        ]
+    },
+    {
+        "order_id": 12042,
+        "user_id": 462,
+        "total_amount": 137506.57,
+        "discounted_total": 133000.21,
+        "total_products": 3,
+        "total_quantity": 4,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5203,
+                "product_title": "Product 5203",
+                "quantity": 2,
+                "unit_price": 26244.83,
+                "total_amount": 52489.66,
+                "discount_percentage": 5,
+                "discounted_total": 49865.18
+            },
+            {
+                "line_number": 2,
+                "product_id": 5022,
+                "product_title": "Product 5022",
+                "quantity": 1,
+                "unit_price": 47379.41,
+                "total_amount": 47379.41,
+                "discount_percentage": 0,
+                "discounted_total": 47379.41
+            },
+            {
+                "line_number": 3,
+                "product_id": 5230,
+                "product_title": "Product 5230",
+                "quantity": 1,
+                "unit_price": 37637.5,
+                "total_amount": 37637.5,
+                "discount_percentage": 5,
+                "discounted_total": 35755.62
+            }
+        ]
+    },
+    {
+        "order_id": 12043,
+        "user_id": 490,
+        "total_amount": 114725.43,
+        "discounted_total": 103252.89,
+        "total_products": 2,
+        "total_quantity": 7,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5035,
+                "product_title": "Product 5035",
+                "quantity": 5,
+                "unit_price": 7988.21,
+                "total_amount": 39941.05,
+                "discount_percentage": 10,
+                "discounted_total": 35946.95
+            },
+            {
+                "line_number": 2,
+                "product_id": 5094,
+                "product_title": "Product 5094",
+                "quantity": 2,
+                "unit_price": 37392.19,
+                "total_amount": 74784.38,
+                "discount_percentage": 10,
+                "discounted_total": 67305.94
+            }
+        ]
+    },
+    {
+        "order_id": 12044,
+        "user_id": 203,
+        "total_amount": 119166.69,
+        "discounted_total": 111197.51,
+        "total_products": 3,
+        "total_quantity": 9,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5204,
+                "product_title": "Product 5204",
+                "quantity": 3,
+                "unit_price": 2520.87,
+                "total_amount": 7562.61,
+                "discount_percentage": 10,
+                "discounted_total": 6806.35
+            },
+            {
+                "line_number": 2,
+                "product_id": 5146,
+                "product_title": "Product 5146",
+                "quantity": 5,
+                "unit_price": 14425.83,
+                "total_amount": 72129.15,
+                "discount_percentage": 10,
+                "discounted_total": 64916.23
+            },
+            {
+                "line_number": 3,
+                "product_id": 5275,
+                "product_title": "Product 5275",
+                "quantity": 1,
+                "unit_price": 39474.93,
+                "total_amount": 39474.93,
+                "discount_percentage": 0,
+                "discounted_total": 39474.93
+            }
+        ]
+    },
+    {
+        "order_id": 12045,
+        "user_id": 103,
+        "total_amount": 124940.55,
+        "discounted_total": 106199.47,
+        "total_products": 1,
+        "total_quantity": 5,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5045,
+                "product_title": "Product 5045",
+                "quantity": 5,
+                "unit_price": 24988.11,
+                "total_amount": 124940.55,
+                "discount_percentage": 15,
+                "discounted_total": 106199.47
+            }
+        ]
+    },
+    {
+        "order_id": 12046,
+        "user_id": 246,
+        "total_amount": 31681.83,
+        "discounted_total": 26929.56,
+        "total_products": 1,
+        "total_quantity": 1,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5266,
+                "product_title": "Product 5266",
+                "quantity": 1,
+                "unit_price": 31681.83,
+                "total_amount": 31681.83,
+                "discount_percentage": 15,
+                "discounted_total": 26929.56
+            }
+        ]
+    },
+    {
+        "order_id": 12047,
+        "user_id": 427,
+        "total_amount": 93907.06,
+        "discounted_total": 93907.06,
+        "total_products": 1,
+        "total_quantity": 2,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5058,
+                "product_title": "Product 5058",
+                "quantity": 2,
+                "unit_price": 46953.53,
+                "total_amount": 93907.06,
+                "discount_percentage": 0,
+                "discounted_total": 93907.06
+            }
+        ]
+    },
+    {
+        "order_id": 12048,
+        "user_id": 190,
+        "total_amount": 200406.32,
+        "discounted_total": 162369.48,
+        "total_products": 2,
+        "total_quantity": 5,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5095,
+                "product_title": "Product 5095",
+                "quantity": 1,
+                "unit_price": 13629.52,
+                "total_amount": 13629.52,
+                "discount_percentage": 5,
+                "discounted_total": 12948.04
+            },
+            {
+                "line_number": 2,
+                "product_id": 5043,
+                "product_title": "Product 5043",
+                "quantity": 4,
+                "unit_price": 46694.2,
+                "total_amount": 186776.8,
+                "discount_percentage": 20,
+                "discounted_total": 149421.44
+            }
+        ]
+    },
+    {
+        "order_id": 12049,
+        "user_id": 394,
+        "total_amount": 424842.0,
+        "discounted_total": 413288.11,
+        "total_products": 2,
+        "total_quantity": 10,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5074,
+                "product_title": "Product 5074",
+                "quantity": 5,
+                "unit_price": 38752.85,
+                "total_amount": 193764.25,
+                "discount_percentage": 0,
+                "discounted_total": 193764.25
+            },
+            {
+                "line_number": 2,
+                "product_id": 5227,
+                "product_title": "Product 5227",
+                "quantity": 5,
+                "unit_price": 46215.55,
+                "total_amount": 231077.75,
+                "discount_percentage": 5,
+                "discounted_total": 219523.86
+            }
+        ]
+    },
+    {
+        "order_id": 12050,
+        "user_id": 8,
+        "total_amount": 25244.4,
+        "discounted_total": 20195.52,
+        "total_products": 1,
+        "total_quantity": 1,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5163,
+                "product_title": "Product 5163",
+                "quantity": 1,
+                "unit_price": 25244.4,
+                "total_amount": 25244.4,
+                "discount_percentage": 20,
+                "discounted_total": 20195.52
+            }
+        ]
+    },
+    {
+        "order_id": 12051,
+        "user_id": 180,
+        "total_amount": 120924.69,
+        "discounted_total": 114878.46,
+        "total_products": 1,
+        "total_quantity": 3,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5175,
+                "product_title": "Product 5175",
+                "quantity": 3,
+                "unit_price": 40308.23,
+                "total_amount": 120924.69,
+                "discount_percentage": 5,
+                "discounted_total": 114878.46
+            }
+        ]
+    },
+    {
+        "order_id": 12052,
+        "user_id": 259,
+        "total_amount": 138553.56,
+        "discounted_total": 118185.83,
+        "total_products": 2,
+        "total_quantity": 6,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5103,
+                "product_title": "Product 5103",
+                "quantity": 4,
+                "unit_price": 32561.88,
+                "total_amount": 130247.52,
+                "discount_percentage": 15,
+                "discounted_total": 110710.39
+            },
+            {
+                "line_number": 2,
+                "product_id": 5029,
+                "product_title": "Product 5029",
+                "quantity": 2,
+                "unit_price": 4153.02,
+                "total_amount": 8306.04,
+                "discount_percentage": 10,
+                "discounted_total": 7475.44
+            }
+        ]
+    },
+    {
+        "order_id": 12053,
+        "user_id": 172,
+        "total_amount": 79118.62,
+        "discounted_total": 75162.69,
+        "total_products": 1,
+        "total_quantity": 2,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5116,
+                "product_title": "Product 5116",
+                "quantity": 2,
+                "unit_price": 39559.31,
+                "total_amount": 79118.62,
+                "discount_percentage": 5,
+                "discounted_total": 75162.69
+            }
+        ]
+    },
+    {
+        "order_id": 12054,
+        "user_id": 83,
+        "total_amount": 278973.48,
+        "discounted_total": 230073.63,
+        "total_products": 3,
+        "total_quantity": 9,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5225,
+                "product_title": "Product 5225",
+                "quantity": 1,
+                "unit_price": 45965.7,
+                "total_amount": 45965.7,
+                "discount_percentage": 5,
+                "discounted_total": 43667.41
+            },
+            {
+                "line_number": 2,
+                "product_id": 5013,
+                "product_title": "Product 5013",
+                "quantity": 5,
+                "unit_price": 19968.18,
+                "total_amount": 99840.9,
+                "discount_percentage": 20,
+                "discounted_total": 79872.72
+            },
+            {
+                "line_number": 3,
+                "product_id": 5226,
+                "product_title": "Product 5226",
+                "quantity": 3,
+                "unit_price": 44388.96,
+                "total_amount": 133166.88,
+                "discount_percentage": 20,
+                "discounted_total": 106533.5
+            }
+        ]
+    },
+    {
+        "order_id": 12055,
+        "user_id": 58,
+        "total_amount": 99804.66,
+        "discounted_total": 99804.66,
+        "total_products": 1,
+        "total_quantity": 3,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5281,
+                "product_title": "Product 5281",
+                "quantity": 3,
+                "unit_price": 33268.22,
+                "total_amount": 99804.66,
+                "discount_percentage": 0,
+                "discounted_total": 99804.66
+            }
+        ]
+    },
+    {
+        "order_id": 12056,
+        "user_id": 20,
+        "total_amount": 272884.19,
+        "discounted_total": 258223.19,
+        "total_products": 3,
+        "total_quantity": 13,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5034,
+                "product_title": "Product 5034",
+                "quantity": 5,
+                "unit_price": 14941.95,
+                "total_amount": 74709.75,
+                "discount_percentage": 0,
+                "discounted_total": 74709.75
+            },
+            {
+                "line_number": 2,
+                "product_id": 5210,
+                "product_title": "Product 5210",
+                "quantity": 5,
+                "unit_price": 20625.79,
+                "total_amount": 103128.95,
+                "discount_percentage": 5,
+                "discounted_total": 97972.5
+            },
+            {
+                "line_number": 3,
+                "product_id": 5266,
+                "product_title": "Product 5266",
+                "quantity": 3,
+                "unit_price": 31681.83,
+                "total_amount": 95045.49,
+                "discount_percentage": 10,
+                "discounted_total": 85540.94
+            }
+        ]
+    },
+    {
+        "order_id": 12057,
+        "user_id": 196,
+        "total_amount": 55411.64,
+        "discounted_total": 55411.64,
+        "total_products": 1,
+        "total_quantity": 2,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5054,
+                "product_title": "Product 5054",
+                "quantity": 2,
+                "unit_price": 27705.82,
+                "total_amount": 55411.64,
+                "discount_percentage": 0,
+                "discounted_total": 55411.64
+            }
+        ]
+    },
+    {
+        "order_id": 12058,
+        "user_id": 394,
+        "total_amount": 24190.28,
+        "discounted_total": 20561.74,
+        "total_products": 1,
+        "total_quantity": 1,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5289,
+                "product_title": "Product 5289",
+                "quantity": 1,
+                "unit_price": 24190.28,
+                "total_amount": 24190.28,
+                "discount_percentage": 15,
+                "discounted_total": 20561.74
+            }
+        ]
+    },
+    {
+        "order_id": 12059,
+        "user_id": 331,
+        "total_amount": 288491.65,
+        "discounted_total": 237984.93,
+        "total_products": 3,
+        "total_quantity": 10,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5062,
+                "product_title": "Product 5062",
+                "quantity": 5,
+                "unit_price": 30352.4,
+                "total_amount": 151762.0,
+                "discount_percentage": 20,
+                "discounted_total": 121409.6
+            },
+            {
+                "line_number": 2,
+                "product_id": 5115,
+                "product_title": "Product 5115",
+                "quantity": 1,
+                "unit_price": 35958.05,
+                "total_amount": 35958.05,
+                "discount_percentage": 0,
+                "discounted_total": 35958.05
+            },
+            {
+                "line_number": 3,
+                "product_id": 5019,
+                "product_title": "Product 5019",
+                "quantity": 4,
+                "unit_price": 25192.9,
+                "total_amount": 100771.6,
+                "discount_percentage": 20,
+                "discounted_total": 80617.28
+            }
+        ]
+    },
+    {
+        "order_id": 12060,
+        "user_id": 129,
+        "total_amount": 380257.76,
+        "discounted_total": 332247.61,
+        "total_products": 2,
+        "total_quantity": 8,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5145,
+                "product_title": "Product 5145",
+                "quantity": 4,
+                "unit_price": 46735.68,
+                "total_amount": 186942.72,
+                "discount_percentage": 5,
+                "discounted_total": 177595.58
+            },
+            {
+                "line_number": 2,
+                "product_id": 5199,
+                "product_title": "Product 5199",
+                "quantity": 4,
+                "unit_price": 48328.76,
+                "total_amount": 193315.04,
+                "discount_percentage": 20,
+                "discounted_total": 154652.03
+            }
+        ]
+    },
+    {
+        "order_id": 12061,
+        "user_id": 115,
+        "total_amount": 56640.99,
+        "discounted_total": 49311.56,
+        "total_products": 2,
+        "total_quantity": 7,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5233,
+                "product_title": "Product 5233",
+                "quantity": 2,
+                "unit_price": 16653.32,
+                "total_amount": 33306.64,
+                "discount_percentage": 15,
+                "discounted_total": 28310.64
+            },
+            {
+                "line_number": 2,
+                "product_id": 5246,
+                "product_title": "Product 5246",
+                "quantity": 5,
+                "unit_price": 4666.87,
+                "total_amount": 23334.35,
+                "discount_percentage": 10,
+                "discounted_total": 21000.92
+            }
+        ]
+    },
+    {
+        "order_id": 12062,
+        "user_id": 132,
+        "total_amount": 97837.66,
+        "discounted_total": 83162.01,
+        "total_products": 1,
+        "total_quantity": 2,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5147,
+                "product_title": "Product 5147",
+                "quantity": 2,
+                "unit_price": 48918.83,
+                "total_amount": 97837.66,
+                "discount_percentage": 15,
+                "discounted_total": 83162.01
+            }
+        ]
+    },
+    {
+        "order_id": 12063,
+        "user_id": 413,
+        "total_amount": 26729.14,
+        "discounted_total": 22719.77,
+        "total_products": 1,
+        "total_quantity": 1,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5189,
+                "product_title": "Product 5189",
+                "quantity": 1,
+                "unit_price": 26729.14,
+                "total_amount": 26729.14,
+                "discount_percentage": 15,
+                "discounted_total": 22719.77
+            }
+        ]
+    },
+    {
+        "order_id": 12064,
+        "user_id": 206,
+        "total_amount": 391908.45,
+        "discounted_total": 356811.89,
+        "total_products": 2,
+        "total_quantity": 9,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5074,
+                "product_title": "Product 5074",
+                "quantity": 4,
+                "unit_price": 38752.85,
+                "total_amount": 155011.4,
+                "discount_percentage": 15,
+                "discounted_total": 131759.69
+            },
+            {
+                "line_number": 2,
+                "product_id": 5022,
+                "product_title": "Product 5022",
+                "quantity": 5,
+                "unit_price": 47379.41,
+                "total_amount": 236897.05,
+                "discount_percentage": 5,
+                "discounted_total": 225052.2
+            }
+        ]
+    },
+    {
+        "order_id": 12065,
+        "user_id": 216,
+        "total_amount": 4146.84,
+        "discounted_total": 3524.81,
+        "total_products": 1,
+        "total_quantity": 2,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5181,
+                "product_title": "Product 5181",
+                "quantity": 2,
+                "unit_price": 2073.42,
+                "total_amount": 4146.84,
+                "discount_percentage": 15,
+                "discounted_total": 3524.81
+            }
+        ]
+    },
+    {
+        "order_id": 12066,
+        "user_id": 173,
+        "total_amount": 186894.32,
+        "discounted_total": 167209.99,
+        "total_products": 2,
+        "total_quantity": 8,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5236,
+                "product_title": "Product 5236",
+                "quantity": 4,
+                "unit_price": 4974.52,
+                "total_amount": 19898.08,
+                "discount_percentage": 15,
+                "discounted_total": 16913.37
+            },
+            {
+                "line_number": 2,
+                "product_id": 5232,
+                "product_title": "Product 5232",
+                "quantity": 4,
+                "unit_price": 41749.06,
+                "total_amount": 166996.24,
+                "discount_percentage": 10,
+                "discounted_total": 150296.62
+            }
+        ]
+    },
+    {
+        "order_id": 12067,
+        "user_id": 365,
+        "total_amount": 290431.04,
+        "discounted_total": 275909.48,
+        "total_products": 2,
+        "total_quantity": 7,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5205,
+                "product_title": "Product 5205",
+                "quantity": 5,
+                "unit_price": 42142.98,
+                "total_amount": 210714.9,
+                "discount_percentage": 5,
+                "discounted_total": 200179.15
+            },
+            {
+                "line_number": 2,
+                "product_id": 5069,
+                "product_title": "Product 5069",
+                "quantity": 2,
+                "unit_price": 39858.07,
+                "total_amount": 79716.14,
+                "discount_percentage": 5,
+                "discounted_total": 75730.33
+            }
+        ]
+    },
+    {
+        "order_id": 12068,
+        "user_id": 187,
+        "total_amount": 52207.26,
+        "discounted_total": 41765.81,
+        "total_products": 1,
+        "total_quantity": 2,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5292,
+                "product_title": "Product 5292",
+                "quantity": 2,
+                "unit_price": 26103.63,
+                "total_amount": 52207.26,
+                "discount_percentage": 20,
+                "discounted_total": 41765.81
+            }
+        ]
+    },
+    {
+        "order_id": 12069,
+        "user_id": 73,
+        "total_amount": 141056.24,
+        "discounted_total": 124888.03,
+        "total_products": 2,
+        "total_quantity": 5,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5281,
+                "product_title": "Product 5281",
+                "quantity": 3,
+                "unit_price": 33268.22,
+                "total_amount": 99804.66,
+                "discount_percentage": 10,
+                "discounted_total": 89824.19
+            },
+            {
+                "line_number": 2,
+                "product_id": 5210,
+                "product_title": "Product 5210",
+                "quantity": 2,
+                "unit_price": 20625.79,
+                "total_amount": 41251.58,
+                "discount_percentage": 15,
+                "discounted_total": 35063.84
+            }
+        ]
+    },
+    {
+        "order_id": 12070,
+        "user_id": 27,
+        "total_amount": 272347.06,
+        "discounted_total": 238305.37,
+        "total_products": 2,
+        "total_quantity": 9,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5056,
+                "product_title": "Product 5056",
+                "quantity": 4,
+                "unit_price": 34051.89,
+                "total_amount": 136207.56,
+                "discount_percentage": 10,
+                "discounted_total": 122586.8
+            },
+            {
+                "line_number": 2,
+                "product_id": 5278,
+                "product_title": "Product 5278",
+                "quantity": 5,
+                "unit_price": 27227.9,
+                "total_amount": 136139.5,
+                "discount_percentage": 15,
+                "discounted_total": 115718.57
+            }
+        ]
+    },
+    {
+        "order_id": 12071,
+        "user_id": 456,
+        "total_amount": 74238.69,
+        "discounted_total": 59390.95,
+        "total_products": 1,
+        "total_quantity": 3,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5112,
+                "product_title": "Product 5112",
+                "quantity": 3,
+                "unit_price": 24746.23,
+                "total_amount": 74238.69,
+                "discount_percentage": 20,
+                "discounted_total": 59390.95
+            }
+        ]
+    },
+    {
+        "order_id": 12072,
+        "user_id": 93,
+        "total_amount": 208424.0,
+        "discounted_total": 177160.4,
+        "total_products": 1,
+        "total_quantity": 5,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5197,
+                "product_title": "Product 5197",
+                "quantity": 5,
+                "unit_price": 41684.8,
+                "total_amount": 208424.0,
+                "discount_percentage": 15,
+                "discounted_total": 177160.4
+            }
+        ]
+    },
+    {
+        "order_id": 12073,
+        "user_id": 382,
+        "total_amount": 164935.96,
+        "discounted_total": 140455.1,
+        "total_products": 2,
+        "total_quantity": 6,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5013,
+                "product_title": "Product 5013",
+                "quantity": 4,
+                "unit_price": 19968.18,
+                "total_amount": 79872.72,
+                "discount_percentage": 20,
+                "discounted_total": 63898.18
+            },
+            {
+                "line_number": 2,
+                "product_id": 5106,
+                "product_title": "Product 5106",
+                "quantity": 2,
+                "unit_price": 42531.62,
+                "total_amount": 85063.24,
+                "discount_percentage": 10,
+                "discounted_total": 76556.92
+            }
+        ]
+    },
+    {
+        "order_id": 12074,
+        "user_id": 126,
+        "total_amount": 164753.24,
+        "discounted_total": 152135.4,
+        "total_products": 3,
+        "total_quantity": 10,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5289,
+                "product_title": "Product 5289",
+                "quantity": 5,
+                "unit_price": 24190.28,
+                "total_amount": 120951.4,
+                "discount_percentage": 5,
+                "discounted_total": 114903.83
+            },
+            {
+                "line_number": 2,
+                "product_id": 5080,
+                "product_title": "Product 5080",
+                "quantity": 2,
+                "unit_price": 10446.35,
+                "total_amount": 20892.7,
+                "discount_percentage": 15,
+                "discounted_total": 17758.8
+            },
+            {
+                "line_number": 3,
+                "product_id": 5206,
+                "product_title": "Product 5206",
+                "quantity": 3,
+                "unit_price": 7636.38,
+                "total_amount": 22909.14,
+                "discount_percentage": 15,
+                "discounted_total": 19472.77
+            }
+        ]
+    },
+    {
+        "order_id": 12075,
+        "user_id": 44,
+        "total_amount": 238682.78,
+        "discounted_total": 197876.91,
+        "total_products": 3,
+        "total_quantity": 11,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5067,
+                "product_title": "Product 5067",
+                "quantity": 5,
+                "unit_price": 40805.87,
+                "total_amount": 204029.35,
+                "discount_percentage": 20,
+                "discounted_total": 163223.48
+            },
+            {
+                "line_number": 2,
+                "product_id": 5250,
+                "product_title": "Product 5250",
+                "quantity": 5,
+                "unit_price": 4571.98,
+                "total_amount": 22859.9,
+                "discount_percentage": 0,
+                "discounted_total": 22859.9
+            },
+            {
+                "line_number": 3,
+                "product_id": 5162,
+                "product_title": "Product 5162",
+                "quantity": 1,
+                "unit_price": 11793.53,
+                "total_amount": 11793.53,
+                "discount_percentage": 0,
+                "discounted_total": 11793.53
+            }
+        ]
+    },
+    {
+        "order_id": 12076,
+        "user_id": 437,
+        "total_amount": 17436.52,
+        "discounted_total": 15692.87,
+        "total_products": 1,
+        "total_quantity": 1,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5005,
+                "product_title": "Product 5005",
+                "quantity": 1,
+                "unit_price": 17436.52,
+                "total_amount": 17436.52,
+                "discount_percentage": 10,
+                "discounted_total": 15692.87
+            }
+        ]
+    },
+    {
+        "order_id": 12077,
+        "user_id": 381,
+        "total_amount": 36936.69,
+        "discounted_total": 35089.86,
+        "total_products": 1,
+        "total_quantity": 3,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5161,
+                "product_title": "Product 5161",
+                "quantity": 3,
+                "unit_price": 12312.23,
+                "total_amount": 36936.69,
+                "discount_percentage": 5,
+                "discounted_total": 35089.86
+            }
+        ]
+    },
+    {
+        "order_id": 12078,
+        "user_id": 186,
+        "total_amount": 90536.61,
+        "discounted_total": 90536.61,
+        "total_products": 1,
+        "total_quantity": 3,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5110,
+                "product_title": "Product 5110",
+                "quantity": 3,
+                "unit_price": 30178.87,
+                "total_amount": 90536.61,
+                "discount_percentage": 0,
+                "discounted_total": 90536.61
+            }
+        ]
+    },
+    {
+        "order_id": 12079,
+        "user_id": 411,
+        "total_amount": 129634.16,
+        "discounted_total": 116935.15,
+        "total_products": 3,
+        "total_quantity": 9,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5162,
+                "product_title": "Product 5162",
+                "quantity": 4,
+                "unit_price": 11793.53,
+                "total_amount": 47174.12,
+                "discount_percentage": 10,
+                "discounted_total": 42456.71
+            },
+            {
+                "line_number": 2,
+                "product_id": 5299,
+                "product_title": "Product 5299",
+                "quantity": 2,
+                "unit_price": 39908.01,
+                "total_amount": 79816.02,
+                "discount_percentage": 10,
+                "discounted_total": 71834.42
+            },
+            {
+                "line_number": 3,
+                "product_id": 5229,
+                "product_title": "Product 5229",
+                "quantity": 3,
+                "unit_price": 881.34,
+                "total_amount": 2644.02,
+                "discount_percentage": 0,
+                "discounted_total": 2644.02
+            }
+        ]
+    },
+    {
+        "order_id": 12080,
+        "user_id": 288,
+        "total_amount": 436968.43,
+        "discounted_total": 405387.42,
+        "total_products": 3,
+        "total_quantity": 13,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5082,
+                "product_title": "Product 5082",
+                "quantity": 4,
+                "unit_price": 45615.0,
+                "total_amount": 182460.0,
+                "discount_percentage": 0,
+                "discounted_total": 182460.0
+            },
+            {
+                "line_number": 2,
+                "product_id": 5078,
+                "product_title": "Product 5078",
+                "quantity": 5,
+                "unit_price": 25140.79,
+                "total_amount": 125703.95,
+                "discount_percentage": 20,
+                "discounted_total": 100563.16
+            },
+            {
+                "line_number": 3,
+                "product_id": 5084,
+                "product_title": "Product 5084",
+                "quantity": 4,
+                "unit_price": 32201.12,
+                "total_amount": 128804.48,
+                "discount_percentage": 5,
+                "discounted_total": 122364.26
+            }
+        ]
+    },
+    {
+        "order_id": 12081,
+        "user_id": 451,
+        "total_amount": 109306.09,
+        "discounted_total": 107299.18,
+        "total_products": 3,
+        "total_quantity": 6,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5241,
+                "product_title": "Product 5241",
+                "quantity": 1,
+                "unit_price": 9368.32,
+                "total_amount": 9368.32,
+                "discount_percentage": 5,
+                "discounted_total": 8899.9
+            },
+            {
+                "line_number": 2,
+                "product_id": 5144,
+                "product_title": "Product 5144",
+                "quantity": 4,
+                "unit_price": 17291.99,
+                "total_amount": 69167.96,
+                "discount_percentage": 0,
+                "discounted_total": 69167.96
+            },
+            {
+                "line_number": 3,
+                "product_id": 5128,
+                "product_title": "Product 5128",
+                "quantity": 1,
+                "unit_price": 30769.81,
+                "total_amount": 30769.81,
+                "discount_percentage": 5,
+                "discounted_total": 29231.32
+            }
+        ]
+    },
+    {
+        "order_id": 12082,
+        "user_id": 353,
+        "total_amount": 171735.71,
+        "discounted_total": 158799.04,
+        "total_products": 2,
+        "total_quantity": 5,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5243,
+                "product_title": "Product 5243",
+                "quantity": 4,
+                "unit_price": 35684.12,
+                "total_amount": 142736.48,
+                "discount_percentage": 5,
+                "discounted_total": 135599.66
+            },
+            {
+                "line_number": 2,
+                "product_id": 5195,
+                "product_title": "Product 5195",
+                "quantity": 1,
+                "unit_price": 28999.23,
+                "total_amount": 28999.23,
+                "discount_percentage": 20,
+                "discounted_total": 23199.38
+            }
+        ]
+    },
+    {
+        "order_id": 12083,
+        "user_id": 497,
+        "total_amount": 350184.4,
+        "discounted_total": 339087.16,
+        "total_products": 2,
+        "total_quantity": 9,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5226,
+                "product_title": "Product 5226",
+                "quantity": 5,
+                "unit_price": 44388.96,
+                "total_amount": 221944.8,
+                "discount_percentage": 5,
+                "discounted_total": 210847.56
+            },
+            {
+                "line_number": 2,
+                "product_id": 5300,
+                "product_title": "Product 5300",
+                "quantity": 4,
+                "unit_price": 32059.9,
+                "total_amount": 128239.6,
+                "discount_percentage": 0,
+                "discounted_total": 128239.6
+            }
+        ]
+    },
+    {
+        "order_id": 12084,
+        "user_id": 91,
+        "total_amount": 72818.49,
+        "discounted_total": 72818.49,
+        "total_products": 2,
+        "total_quantity": 6,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5291,
+                "product_title": "Product 5291",
+                "quantity": 3,
+                "unit_price": 17481.6,
+                "total_amount": 52444.8,
+                "discount_percentage": 0,
+                "discounted_total": 52444.8
+            },
+            {
+                "line_number": 2,
+                "product_id": 5177,
+                "product_title": "Product 5177",
+                "quantity": 3,
+                "unit_price": 6791.23,
+                "total_amount": 20373.69,
+                "discount_percentage": 0,
+                "discounted_total": 20373.69
+            }
+        ]
+    },
+    {
+        "order_id": 12085,
+        "user_id": 57,
+        "total_amount": 109071.28,
+        "discounted_total": 103617.72,
+        "total_products": 1,
+        "total_quantity": 4,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5154,
+                "product_title": "Product 5154",
+                "quantity": 4,
+                "unit_price": 27267.82,
+                "total_amount": 109071.28,
+                "discount_percentage": 5,
+                "discounted_total": 103617.72
+            }
+        ]
+    },
+    {
+        "order_id": 12086,
+        "user_id": 457,
+        "total_amount": 260320.38,
+        "discounted_total": 223380.4,
+        "total_products": 3,
+        "total_quantity": 7,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5101,
+                "product_title": "Product 5101",
+                "quantity": 1,
+                "unit_price": 48897.74,
+                "total_amount": 48897.74,
+                "discount_percentage": 10,
+                "discounted_total": 44007.97
+            },
+            {
+                "line_number": 2,
+                "product_id": 5165,
+                "product_title": "Product 5165",
+                "quantity": 5,
+                "unit_price": 40937.29,
+                "total_amount": 204686.45,
+                "discount_percentage": 15,
+                "discounted_total": 173983.48
+            },
+            {
+                "line_number": 3,
+                "product_id": 5150,
+                "product_title": "Product 5150",
+                "quantity": 1,
+                "unit_price": 6736.19,
+                "total_amount": 6736.19,
+                "discount_percentage": 20,
+                "discounted_total": 5388.95
+            }
+        ]
+    },
+    {
+        "order_id": 12087,
+        "user_id": 251,
+        "total_amount": 365630.77,
+        "discounted_total": 341106.89,
+        "total_products": 3,
+        "total_quantity": 13,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5214,
+                "product_title": "Product 5214",
+                "quantity": 3,
+                "unit_price": 45910.64,
+                "total_amount": 137731.92,
+                "discount_percentage": 5,
+                "discounted_total": 130845.32
+            },
+            {
+                "line_number": 2,
+                "product_id": 5087,
+                "product_title": "Product 5087",
+                "quantity": 5,
+                "unit_price": 35274.56,
+                "total_amount": 176372.8,
+                "discount_percentage": 10,
+                "discounted_total": 158735.52
+            },
+            {
+                "line_number": 3,
+                "product_id": 5187,
+                "product_title": "Product 5187",
+                "quantity": 5,
+                "unit_price": 10305.21,
+                "total_amount": 51526.05,
+                "discount_percentage": 0,
+                "discounted_total": 51526.05
+            }
+        ]
+    },
+    {
+        "order_id": 12088,
+        "user_id": 222,
+        "total_amount": 149681.57,
+        "discounted_total": 130024.19,
+        "total_products": 2,
+        "total_quantity": 5,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5086,
+                "product_title": "Product 5086",
+                "quantity": 2,
+                "unit_price": 27948.52,
+                "total_amount": 55897.04,
+                "discount_percentage": 10,
+                "discounted_total": 50307.34
+            },
+            {
+                "line_number": 2,
+                "product_id": 5027,
+                "product_title": "Product 5027",
+                "quantity": 3,
+                "unit_price": 31261.51,
+                "total_amount": 93784.53,
+                "discount_percentage": 15,
+                "discounted_total": 79716.85
+            }
+        ]
+    },
+    {
+        "order_id": 12089,
+        "user_id": 17,
+        "total_amount": 127292.15,
+        "discounted_total": 114794.34,
+        "total_products": 2,
+        "total_quantity": 7,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5021,
+                "product_title": "Product 5021",
+                "quantity": 4,
+                "unit_price": 16200.77,
+                "total_amount": 64803.08,
+                "discount_percentage": 0,
+                "discounted_total": 64803.08
+            },
+            {
+                "line_number": 2,
+                "product_id": 5140,
+                "product_title": "Product 5140",
+                "quantity": 3,
+                "unit_price": 20829.69,
+                "total_amount": 62489.07,
+                "discount_percentage": 20,
+                "discounted_total": 49991.26
+            }
+        ]
+    },
+    {
+        "order_id": 12090,
+        "user_id": 155,
+        "total_amount": 72945.4,
+        "discounted_total": 72945.4,
+        "total_products": 1,
+        "total_quantity": 5,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5006,
+                "product_title": "Product 5006",
+                "quantity": 5,
+                "unit_price": 14589.08,
+                "total_amount": 72945.4,
+                "discount_percentage": 0,
+                "discounted_total": 72945.4
+            }
+        ]
+    },
+    {
+        "order_id": 12091,
+        "user_id": 357,
+        "total_amount": 139615.84,
+        "discounted_total": 119141.88,
+        "total_products": 2,
+        "total_quantity": 5,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5103,
+                "product_title": "Product 5103",
+                "quantity": 4,
+                "unit_price": 32561.88,
+                "total_amount": 130247.52,
+                "discount_percentage": 15,
+                "discounted_total": 110710.39
+            },
+            {
+                "line_number": 2,
+                "product_id": 5241,
+                "product_title": "Product 5241",
+                "quantity": 1,
+                "unit_price": 9368.32,
+                "total_amount": 9368.32,
+                "discount_percentage": 10,
+                "discounted_total": 8431.49
+            }
+        ]
+    },
+    {
+        "order_id": 12092,
+        "user_id": 68,
+        "total_amount": 168967.36,
+        "discounted_total": 146851.97,
+        "total_products": 2,
+        "total_quantity": 9,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5172,
+                "product_title": "Product 5172",
+                "quantity": 5,
+                "unit_price": 20874.6,
+                "total_amount": 104373.0,
+                "discount_percentage": 15,
+                "discounted_total": 88717.05
+            },
+            {
+                "line_number": 2,
+                "product_id": 5188,
+                "product_title": "Product 5188",
+                "quantity": 4,
+                "unit_price": 16148.59,
+                "total_amount": 64594.36,
+                "discount_percentage": 10,
+                "discounted_total": 58134.92
+            }
+        ]
+    },
+    {
+        "order_id": 12093,
+        "user_id": 43,
+        "total_amount": 151863.81,
+        "discounted_total": 132090.38,
+        "total_products": 2,
+        "total_quantity": 5,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5134,
+                "product_title": "Product 5134",
+                "quantity": 2,
+                "unit_price": 45870.51,
+                "total_amount": 91741.02,
+                "discount_percentage": 15,
+                "discounted_total": 77979.87
+            },
+            {
+                "line_number": 2,
+                "product_id": 5283,
+                "product_title": "Product 5283",
+                "quantity": 3,
+                "unit_price": 20040.93,
+                "total_amount": 60122.79,
+                "discount_percentage": 10,
+                "discounted_total": 54110.51
+            }
+        ]
+    },
+    {
+        "order_id": 12094,
+        "user_id": 413,
+        "total_amount": 219746.71,
+        "discounted_total": 218304.31,
+        "total_products": 2,
+        "total_quantity": 6,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5044,
+                "product_title": "Product 5044",
+                "quantity": 5,
+                "unit_price": 38179.76,
+                "total_amount": 190898.8,
+                "discount_percentage": 0,
+                "discounted_total": 190898.8
+            },
+            {
+                "line_number": 2,
+                "product_id": 5164,
+                "product_title": "Product 5164",
+                "quantity": 1,
+                "unit_price": 28847.91,
+                "total_amount": 28847.91,
+                "discount_percentage": 5,
+                "discounted_total": 27405.51
+            }
+        ]
+    },
+    {
+        "order_id": 12095,
+        "user_id": 192,
+        "total_amount": 23323.21,
+        "discounted_total": 22157.05,
+        "total_products": 1,
+        "total_quantity": 1,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5125,
+                "product_title": "Product 5125",
+                "quantity": 1,
+                "unit_price": 23323.21,
+                "total_amount": 23323.21,
+                "discount_percentage": 5,
+                "discounted_total": 22157.05
+            }
+        ]
+    },
+    {
+        "order_id": 12096,
+        "user_id": 399,
+        "total_amount": 181986.8,
+        "discounted_total": 172887.46,
+        "total_products": 1,
+        "total_quantity": 5,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5079,
+                "product_title": "Product 5079",
+                "quantity": 5,
+                "unit_price": 36397.36,
+                "total_amount": 181986.8,
+                "discount_percentage": 5,
+                "discounted_total": 172887.46
+            }
+        ]
+    },
+    {
+        "order_id": 12097,
+        "user_id": 378,
+        "total_amount": 28126.4,
+        "discounted_total": 28126.4,
+        "total_products": 1,
+        "total_quantity": 1,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5039,
+                "product_title": "Product 5039",
+                "quantity": 1,
+                "unit_price": 28126.4,
+                "total_amount": 28126.4,
+                "discount_percentage": 0,
+                "discounted_total": 28126.4
+            }
+        ]
+    },
+    {
+        "order_id": 12098,
+        "user_id": 314,
+        "total_amount": 246779.6,
+        "discounted_total": 214463.52,
+        "total_products": 2,
+        "total_quantity": 8,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5037,
+                "product_title": "Product 5037",
+                "quantity": 5,
+                "unit_price": 43088.11,
+                "total_amount": 215440.55,
+                "discount_percentage": 15,
+                "discounted_total": 183124.47
+            },
+            {
+                "line_number": 2,
+                "product_id": 5080,
+                "product_title": "Product 5080",
+                "quantity": 3,
+                "unit_price": 10446.35,
+                "total_amount": 31339.05,
+                "discount_percentage": 0,
+                "discounted_total": 31339.05
+            }
+        ]
+    },
+    {
+        "order_id": 12099,
+        "user_id": 471,
+        "total_amount": 8306.04,
+        "discounted_total": 7890.74,
+        "total_products": 1,
+        "total_quantity": 2,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5029,
+                "product_title": "Product 5029",
+                "quantity": 2,
+                "unit_price": 4153.02,
+                "total_amount": 8306.04,
+                "discount_percentage": 5,
+                "discounted_total": 7890.74
+            }
+        ]
+    },
+    {
+        "order_id": 12100,
+        "user_id": 368,
+        "total_amount": 145439.92,
+        "discounted_total": 144049.94,
+        "total_products": 3,
+        "total_quantity": 7,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5042,
+                "product_title": "Product 5042",
+                "quantity": 1,
+                "unit_price": 20964.92,
+                "total_amount": 20964.92,
+                "discount_percentage": 0,
+                "discounted_total": 20964.92
+            },
+            {
+                "line_number": 2,
+                "product_id": 5096,
+                "product_title": "Product 5096",
+                "quantity": 4,
+                "unit_price": 6949.92,
+                "total_amount": 27799.68,
+                "discount_percentage": 5,
+                "discounted_total": 26409.7
+            },
+            {
+                "line_number": 3,
+                "product_id": 5047,
+                "product_title": "Product 5047",
+                "quantity": 2,
+                "unit_price": 48337.66,
+                "total_amount": 96675.32,
+                "discount_percentage": 0,
+                "discounted_total": 96675.32
+            }
+        ]
+    },
+    {
+        "order_id": 12101,
+        "user_id": 99,
+        "total_amount": 144986.28,
+        "discounted_total": 115989.02,
+        "total_products": 1,
+        "total_quantity": 3,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5199,
+                "product_title": "Product 5199",
+                "quantity": 3,
+                "unit_price": 48328.76,
+                "total_amount": 144986.28,
+                "discount_percentage": 20,
+                "discounted_total": 115989.02
+            }
+        ]
+    },
+    {
+        "order_id": 12102,
+        "user_id": 375,
+        "total_amount": 338202.98,
+        "discounted_total": 316072.2,
+        "total_products": 2,
+        "total_quantity": 9,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5102,
+                "product_title": "Product 5102",
+                "quantity": 5,
+                "unit_price": 46758.1,
+                "total_amount": 233790.5,
+                "discount_percentage": 5,
+                "discounted_total": 222100.97
+            },
+            {
+                "line_number": 2,
+                "product_id": 5254,
+                "product_title": "Product 5254",
+                "quantity": 4,
+                "unit_price": 26103.12,
+                "total_amount": 104412.48,
+                "discount_percentage": 10,
+                "discounted_total": 93971.23
+            }
+        ]
+    },
+    {
+        "order_id": 12103,
+        "user_id": 74,
+        "total_amount": 210096.19,
+        "discounted_total": 205059.51,
+        "total_products": 3,
+        "total_quantity": 8,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5032,
+                "product_title": "Product 5032",
+                "quantity": 5,
+                "unit_price": 27324.32,
+                "total_amount": 136621.6,
+                "discount_percentage": 0,
+                "discounted_total": 136621.6
+            },
+            {
+                "line_number": 2,
+                "product_id": 5227,
+                "product_title": "Product 5227",
+                "quantity": 1,
+                "unit_price": 46215.55,
+                "total_amount": 46215.55,
+                "discount_percentage": 5,
+                "discounted_total": 43904.77
+            },
+            {
+                "line_number": 3,
+                "product_id": 5095,
+                "product_title": "Product 5095",
+                "quantity": 2,
+                "unit_price": 13629.52,
+                "total_amount": 27259.04,
+                "discount_percentage": 10,
+                "discounted_total": 24533.14
+            }
+        ]
+    },
+    {
+        "order_id": 12104,
+        "user_id": 203,
+        "total_amount": 124370.82,
+        "discounted_total": 116948.26,
+        "total_products": 3,
+        "total_quantity": 5,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5295,
+                "product_title": "Product 5295",
+                "quantity": 1,
+                "unit_price": 1227.0,
+                "total_amount": 1227.0,
+                "discount_percentage": 5,
+                "discounted_total": 1165.65
+            },
+            {
+                "line_number": 2,
+                "product_id": 5097,
+                "product_title": "Product 5097",
+                "quantity": 2,
+                "unit_price": 12040.18,
+                "total_amount": 24080.36,
+                "discount_percentage": 10,
+                "discounted_total": 21672.32
+            },
+            {
+                "line_number": 3,
+                "product_id": 5064,
+                "product_title": "Product 5064",
+                "quantity": 2,
+                "unit_price": 49531.73,
+                "total_amount": 99063.46,
+                "discount_percentage": 5,
+                "discounted_total": 94110.29
+            }
+        ]
+    },
+    {
+        "order_id": 12105,
+        "user_id": 272,
+        "total_amount": 136319.94,
+        "discounted_total": 124471.83,
+        "total_products": 3,
+        "total_quantity": 10,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5152,
+                "product_title": "Product 5152",
+                "quantity": 3,
+                "unit_price": 6454.62,
+                "total_amount": 19363.86,
+                "discount_percentage": 5,
+                "discounted_total": 18395.67
+            },
+            {
+                "line_number": 2,
+                "product_id": 5212,
+                "product_title": "Product 5212",
+                "quantity": 4,
+                "unit_price": 25160.58,
+                "total_amount": 100642.32,
+                "discount_percentage": 10,
+                "discounted_total": 90578.09
+            },
+            {
+                "line_number": 3,
+                "product_id": 5260,
+                "product_title": "Product 5260",
+                "quantity": 3,
+                "unit_price": 5437.92,
+                "total_amount": 16313.76,
+                "discount_percentage": 5,
+                "discounted_total": 15498.07
+            }
+        ]
+    },
+    {
+        "order_id": 12106,
+        "user_id": 34,
+        "total_amount": 23231.88,
+        "discounted_total": 22070.29,
+        "total_products": 1,
+        "total_quantity": 3,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5129,
+                "product_title": "Product 5129",
+                "quantity": 3,
+                "unit_price": 7743.96,
+                "total_amount": 23231.88,
+                "discount_percentage": 5,
+                "discounted_total": 22070.29
+            }
+        ]
+    },
+    {
+        "order_id": 12107,
+        "user_id": 463,
+        "total_amount": 49277.64,
+        "discounted_total": 44349.88,
+        "total_products": 1,
+        "total_quantity": 4,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5033,
+                "product_title": "Product 5033",
+                "quantity": 4,
+                "unit_price": 12319.41,
+                "total_amount": 49277.64,
+                "discount_percentage": 10,
+                "discounted_total": 44349.88
+            }
+        ]
+    },
+    {
+        "order_id": 12108,
+        "user_id": 358,
+        "total_amount": 167349.7,
+        "discounted_total": 162992.17,
+        "total_products": 3,
+        "total_quantity": 10,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5031,
+                "product_title": "Product 5031",
+                "quantity": 4,
+                "unit_price": 30943.61,
+                "total_amount": 123774.44,
+                "discount_percentage": 0,
+                "discounted_total": 123774.44
+            },
+            {
+                "line_number": 2,
+                "product_id": 5221,
+                "product_title": "Product 5221",
+                "quantity": 1,
+                "unit_price": 18920.76,
+                "total_amount": 18920.76,
+                "discount_percentage": 10,
+                "discounted_total": 17028.68
+            },
+            {
+                "line_number": 3,
+                "product_id": 5041,
+                "product_title": "Product 5041",
+                "quantity": 5,
+                "unit_price": 4930.9,
+                "total_amount": 24654.5,
+                "discount_percentage": 10,
+                "discounted_total": 22189.05
+            }
+        ]
+    },
+    {
+        "order_id": 12109,
+        "user_id": 154,
+        "total_amount": 258599.1,
+        "discounted_total": 219809.24,
+        "total_products": 3,
+        "total_quantity": 9,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5034,
+                "product_title": "Product 5034",
+                "quantity": 3,
+                "unit_price": 14941.95,
+                "total_amount": 44825.85,
+                "discount_percentage": 15,
+                "discounted_total": 38101.97
+            },
+            {
+                "line_number": 2,
+                "product_id": 5292,
+                "product_title": "Product 5292",
+                "quantity": 3,
+                "unit_price": 26103.63,
+                "total_amount": 78310.89,
+                "discount_percentage": 15,
+                "discounted_total": 66564.26
+            },
+            {
+                "line_number": 3,
+                "product_id": 5135,
+                "product_title": "Product 5135",
+                "quantity": 3,
+                "unit_price": 45154.12,
+                "total_amount": 135462.36,
+                "discount_percentage": 15,
+                "discounted_total": 115143.01
+            }
+        ]
+    },
+    {
+        "order_id": 12110,
+        "user_id": 22,
+        "total_amount": 253267.56,
+        "discounted_total": 240604.19,
+        "total_products": 2,
+        "total_quantity": 7,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5161,
+                "product_title": "Product 5161",
+                "quantity": 2,
+                "unit_price": 12312.23,
+                "total_amount": 24624.46,
+                "discount_percentage": 5,
+                "discounted_total": 23393.24
+            },
+            {
+                "line_number": 2,
+                "product_id": 5280,
+                "product_title": "Product 5280",
+                "quantity": 5,
+                "unit_price": 45728.62,
+                "total_amount": 228643.1,
+                "discount_percentage": 5,
+                "discounted_total": 217210.95
+            }
+        ]
+    },
+    {
+        "order_id": 12111,
+        "user_id": 79,
+        "total_amount": 145752.92,
+        "discounted_total": 124304.67,
+        "total_products": 3,
+        "total_quantity": 12,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5181,
+                "product_title": "Product 5181",
+                "quantity": 4,
+                "unit_price": 2073.42,
+                "total_amount": 8293.68,
+                "discount_percentage": 10,
+                "discounted_total": 7464.31
+            },
+            {
+                "line_number": 2,
+                "product_id": 5210,
+                "product_title": "Product 5210",
+                "quantity": 4,
+                "unit_price": 20625.79,
+                "total_amount": 82503.16,
+                "discount_percentage": 15,
+                "discounted_total": 70127.69
+            },
+            {
+                "line_number": 3,
+                "product_id": 5239,
+                "product_title": "Product 5239",
+                "quantity": 4,
+                "unit_price": 13739.02,
+                "total_amount": 54956.08,
+                "discount_percentage": 15,
+                "discounted_total": 46712.67
+            }
+        ]
+    },
+    {
+        "order_id": 12112,
+        "user_id": 448,
+        "total_amount": 188715.52,
+        "discounted_total": 188715.52,
+        "total_products": 1,
+        "total_quantity": 4,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5198,
+                "product_title": "Product 5198",
+                "quantity": 4,
+                "unit_price": 47178.88,
+                "total_amount": 188715.52,
+                "discount_percentage": 0,
+                "discounted_total": 188715.52
+            }
+        ]
+    },
+    {
+        "order_id": 12113,
+        "user_id": 205,
+        "total_amount": 100977.6,
+        "discounted_total": 95928.72,
+        "total_products": 1,
+        "total_quantity": 4,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5163,
+                "product_title": "Product 5163",
+                "quantity": 4,
+                "unit_price": 25244.4,
+                "total_amount": 100977.6,
+                "discount_percentage": 5,
+                "discounted_total": 95928.72
+            }
+        ]
+    },
+    {
+        "order_id": 12114,
+        "user_id": 112,
+        "total_amount": 290820.7,
+        "discounted_total": 276279.66,
+        "total_products": 2,
+        "total_quantity": 7,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5008,
+                "product_title": "Product 5008",
+                "quantity": 2,
+                "unit_price": 39705.45,
+                "total_amount": 79410.9,
+                "discount_percentage": 5,
+                "discounted_total": 75440.35
+            },
+            {
+                "line_number": 2,
+                "product_id": 5223,
+                "product_title": "Product 5223",
+                "quantity": 5,
+                "unit_price": 42281.96,
+                "total_amount": 211409.8,
+                "discount_percentage": 5,
+                "discounted_total": 200839.31
+            }
+        ]
+    },
+    {
+        "order_id": 12115,
+        "user_id": 77,
+        "total_amount": 197032.44,
+        "discounted_total": 167477.57,
+        "total_products": 1,
+        "total_quantity": 4,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5009,
+                "product_title": "Product 5009",
+                "quantity": 4,
+                "unit_price": 49258.11,
+                "total_amount": 197032.44,
+                "discount_percentage": 15,
+                "discounted_total": 167477.57
+            }
+        ]
+    },
+    {
+        "order_id": 12116,
+        "user_id": 156,
+        "total_amount": 196307.96,
+        "discounted_total": 185565.01,
+        "total_products": 2,
+        "total_quantity": 5,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5173,
+                "product_title": "Product 5173",
+                "quantity": 1,
+                "unit_price": 9275.56,
+                "total_amount": 9275.56,
+                "discount_percentage": 15,
+                "discounted_total": 7884.23
+            },
+            {
+                "line_number": 2,
+                "product_id": 5102,
+                "product_title": "Product 5102",
+                "quantity": 4,
+                "unit_price": 46758.1,
+                "total_amount": 187032.4,
+                "discount_percentage": 5,
+                "discounted_total": 177680.78
+            }
+        ]
+    },
+    {
+        "order_id": 12117,
+        "user_id": 250,
+        "total_amount": 124766.0,
+        "discounted_total": 108400.86,
+        "total_products": 3,
+        "total_quantity": 12,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5143,
+                "product_title": "Product 5143",
+                "quantity": 4,
+                "unit_price": 10973.28,
+                "total_amount": 43893.12,
+                "discount_percentage": 20,
+                "discounted_total": 35114.5
+            },
+            {
+                "line_number": 2,
+                "product_id": 5117,
+                "product_title": "Product 5117",
+                "quantity": 4,
+                "unit_price": 8857.2,
+                "total_amount": 35428.8,
+                "discount_percentage": 15,
+                "discounted_total": 30114.48
+            },
+            {
+                "line_number": 3,
+                "product_id": 5098,
+                "product_title": "Product 5098",
+                "quantity": 4,
+                "unit_price": 11361.02,
+                "total_amount": 45444.08,
+                "discount_percentage": 5,
+                "discounted_total": 43171.88
+            }
+        ]
+    },
+    {
+        "order_id": 12118,
+        "user_id": 121,
+        "total_amount": 106955.33,
+        "discounted_total": 98816.33,
+        "total_products": 3,
+        "total_quantity": 8,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5031,
+                "product_title": "Product 5031",
+                "quantity": 1,
+                "unit_price": 30943.61,
+                "total_amount": 30943.61,
+                "discount_percentage": 10,
+                "discounted_total": 27849.25
+            },
+            {
+                "line_number": 2,
+                "product_id": 5181,
+                "product_title": "Product 5181",
+                "quantity": 4,
+                "unit_price": 2073.42,
+                "total_amount": 8293.68,
+                "discount_percentage": 20,
+                "discounted_total": 6634.94
+            },
+            {
+                "line_number": 3,
+                "product_id": 5055,
+                "product_title": "Product 5055",
+                "quantity": 3,
+                "unit_price": 22572.68,
+                "total_amount": 67718.04,
+                "discount_percentage": 5,
+                "discounted_total": 64332.14
+            }
+        ]
+    },
+    {
+        "order_id": 12119,
+        "user_id": 351,
+        "total_amount": 310460.46,
+        "discounted_total": 293271.47,
+        "total_products": 3,
+        "total_quantity": 10,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5254,
+                "product_title": "Product 5254",
+                "quantity": 4,
+                "unit_price": 26103.12,
+                "total_amount": 104412.48,
+                "discount_percentage": 0,
+                "discounted_total": 104412.48
+            },
+            {
+                "line_number": 2,
+                "product_id": 5111,
+                "product_title": "Product 5111",
+                "quantity": 3,
+                "unit_price": 22772.02,
+                "total_amount": 68316.06,
+                "discount_percentage": 5,
+                "discounted_total": 64900.26
+            },
+            {
+                "line_number": 3,
+                "product_id": 5214,
+                "product_title": "Product 5214",
+                "quantity": 3,
+                "unit_price": 45910.64,
+                "total_amount": 137731.92,
+                "discount_percentage": 10,
+                "discounted_total": 123958.73
+            }
+        ]
+    },
+    {
+        "order_id": 12120,
+        "user_id": 290,
+        "total_amount": 411354.29,
+        "discounted_total": 370218.86,
+        "total_products": 3,
+        "total_quantity": 10,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5220,
+                "product_title": "Product 5220",
+                "quantity": 5,
+                "unit_price": 38003.33,
+                "total_amount": 190016.65,
+                "discount_percentage": 10,
+                "discounted_total": 171014.98
+            },
+            {
+                "line_number": 2,
+                "product_id": 5063,
+                "product_title": "Product 5063",
+                "quantity": 3,
+                "unit_price": 46575.3,
+                "total_amount": 139725.9,
+                "discount_percentage": 10,
+                "discounted_total": 125753.31
+            },
+            {
+                "line_number": 3,
+                "product_id": 5067,
+                "product_title": "Product 5067",
+                "quantity": 2,
+                "unit_price": 40805.87,
+                "total_amount": 81611.74,
+                "discount_percentage": 10,
+                "discounted_total": 73450.57
+            }
+        ]
+    },
+    {
+        "order_id": 12121,
+        "user_id": 108,
+        "total_amount": 207436.12,
+        "discounted_total": 194600.44,
+        "total_products": 2,
+        "total_quantity": 8,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5033,
+                "product_title": "Product 5033",
+                "quantity": 4,
+                "unit_price": 12319.41,
+                "total_amount": 49277.64,
+                "discount_percentage": 10,
+                "discounted_total": 44349.88
+            },
+            {
+                "line_number": 2,
+                "product_id": 5010,
+                "product_title": "Product 5010",
+                "quantity": 4,
+                "unit_price": 39539.62,
+                "total_amount": 158158.48,
+                "discount_percentage": 5,
+                "discounted_total": 150250.56
+            }
+        ]
+    },
+    {
+        "order_id": 12122,
+        "user_id": 296,
+        "total_amount": 157260.99,
+        "discounted_total": 141534.9,
+        "total_products": 2,
+        "total_quantity": 9,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5120,
+                "product_title": "Product 5120",
+                "quantity": 4,
+                "unit_price": 23924.96,
+                "total_amount": 95699.84,
+                "discount_percentage": 10,
+                "discounted_total": 86129.86
+            },
+            {
+                "line_number": 2,
+                "product_id": 5161,
+                "product_title": "Product 5161",
+                "quantity": 5,
+                "unit_price": 12312.23,
+                "total_amount": 61561.15,
+                "discount_percentage": 10,
+                "discounted_total": 55405.04
+            }
+        ]
+    },
+    {
+        "order_id": 12123,
+        "user_id": 313,
+        "total_amount": 151361.14,
+        "discounted_total": 121088.91,
+        "total_products": 2,
+        "total_quantity": 5,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5100,
+                "product_title": "Product 5100",
+                "quantity": 3,
+                "unit_price": 34091.48,
+                "total_amount": 102274.44,
+                "discount_percentage": 20,
+                "discounted_total": 81819.55
+            },
+            {
+                "line_number": 2,
+                "product_id": 5066,
+                "product_title": "Product 5066",
+                "quantity": 2,
+                "unit_price": 24543.35,
+                "total_amount": 49086.7,
+                "discount_percentage": 20,
+                "discounted_total": 39269.36
+            }
+        ]
+    },
+    {
+        "order_id": 12124,
+        "user_id": 241,
+        "total_amount": 123079.24,
+        "discounted_total": 98463.39,
+        "total_products": 1,
+        "total_quantity": 4,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5128,
+                "product_title": "Product 5128",
+                "quantity": 4,
+                "unit_price": 30769.81,
+                "total_amount": 123079.24,
+                "discount_percentage": 20,
+                "discounted_total": 98463.39
+            }
+        ]
+    },
+    {
+        "order_id": 12125,
+        "user_id": 197,
+        "total_amount": 61561.15,
+        "discounted_total": 61561.15,
+        "total_products": 1,
+        "total_quantity": 5,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5161,
+                "product_title": "Product 5161",
+                "quantity": 5,
+                "unit_price": 12312.23,
+                "total_amount": 61561.15,
+                "discount_percentage": 0,
+                "discounted_total": 61561.15
+            }
+        ]
+    },
+    {
+        "order_id": 12126,
+        "user_id": 252,
+        "total_amount": 40937.29,
+        "discounted_total": 32749.83,
+        "total_products": 1,
+        "total_quantity": 1,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5165,
+                "product_title": "Product 5165",
+                "quantity": 1,
+                "unit_price": 40937.29,
+                "total_amount": 40937.29,
+                "discount_percentage": 20,
+                "discounted_total": 32749.83
+            }
+        ]
+    },
+    {
+        "order_id": 12127,
+        "user_id": 365,
+        "total_amount": 39577.94,
+        "discounted_total": 34440.07,
+        "total_products": 2,
+        "total_quantity": 6,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5137,
+                "product_title": "Product 5137",
+                "quantity": 4,
+                "unit_price": 5900.38,
+                "total_amount": 23601.52,
+                "discount_percentage": 15,
+                "discounted_total": 20061.29
+            },
+            {
+                "line_number": 2,
+                "product_id": 5035,
+                "product_title": "Product 5035",
+                "quantity": 2,
+                "unit_price": 7988.21,
+                "total_amount": 15976.42,
+                "discount_percentage": 10,
+                "discounted_total": 14378.78
+            }
+        ]
+    },
+    {
+        "order_id": 12128,
+        "user_id": 127,
+        "total_amount": 10305.21,
+        "discounted_total": 8759.43,
+        "total_products": 1,
+        "total_quantity": 1,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5187,
+                "product_title": "Product 5187",
+                "quantity": 1,
+                "unit_price": 10305.21,
+                "total_amount": 10305.21,
+                "discount_percentage": 15,
+                "discounted_total": 8759.43
+            }
+        ]
+    },
+    {
+        "order_id": 12129,
+        "user_id": 423,
+        "total_amount": 18658.83,
+        "discounted_total": 16792.95,
+        "total_products": 1,
+        "total_quantity": 3,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5002,
+                "product_title": "Product 5002",
+                "quantity": 3,
+                "unit_price": 6219.61,
+                "total_amount": 18658.83,
+                "discount_percentage": 10,
+                "discounted_total": 16792.95
+            }
+        ]
+    },
+    {
+        "order_id": 12130,
+        "user_id": 103,
+        "total_amount": 212507.72,
+        "discounted_total": 185164.14,
+        "total_products": 3,
+        "total_quantity": 12,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5248,
+                "product_title": "Product 5248",
+                "quantity": 3,
+                "unit_price": 4456.13,
+                "total_amount": 13368.39,
+                "discount_percentage": 10,
+                "discounted_total": 12031.55
+            },
+            {
+                "line_number": 2,
+                "product_id": 5288,
+                "product_title": "Product 5288",
+                "quantity": 4,
+                "unit_price": 34552.82,
+                "total_amount": 138211.28,
+                "discount_percentage": 10,
+                "discounted_total": 124390.15
+            },
+            {
+                "line_number": 3,
+                "product_id": 5075,
+                "product_title": "Product 5075",
+                "quantity": 5,
+                "unit_price": 12185.61,
+                "total_amount": 60928.05,
+                "discount_percentage": 20,
+                "discounted_total": 48742.44
+            }
+        ]
+    },
+    {
+        "order_id": 12131,
+        "user_id": 405,
+        "total_amount": 183166.04,
+        "discounted_total": 151243.44,
+        "total_products": 3,
+        "total_quantity": 9,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5097,
+                "product_title": "Product 5097",
+                "quantity": 1,
+                "unit_price": 12040.18,
+                "total_amount": 12040.18,
+                "discount_percentage": 5,
+                "discounted_total": 11438.17
+            },
+            {
+                "line_number": 2,
+                "product_id": 5062,
+                "product_title": "Product 5062",
+                "quantity": 5,
+                "unit_price": 30352.4,
+                "total_amount": 151762.0,
+                "discount_percentage": 20,
+                "discounted_total": 121409.6
+            },
+            {
+                "line_number": 3,
+                "product_id": 5152,
+                "product_title": "Product 5152",
+                "quantity": 3,
+                "unit_price": 6454.62,
+                "total_amount": 19363.86,
+                "discount_percentage": 5,
+                "discounted_total": 18395.67
+            }
+        ]
+    },
+    {
+        "order_id": 12132,
+        "user_id": 152,
+        "total_amount": 173085.04,
+        "discounted_total": 157235.44,
+        "total_products": 2,
+        "total_quantity": 5,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5217,
+                "product_title": "Product 5217",
+                "quantity": 3,
+                "unit_price": 47968.96,
+                "total_amount": 143906.88,
+                "discount_percentage": 10,
+                "discounted_total": 129516.19
+            },
+            {
+                "line_number": 2,
+                "product_id": 5006,
+                "product_title": "Product 5006",
+                "quantity": 2,
+                "unit_price": 14589.08,
+                "total_amount": 29178.16,
+                "discount_percentage": 5,
+                "discounted_total": 27719.25
+            }
+        ]
+    },
+    {
+        "order_id": 12133,
+        "user_id": 189,
+        "total_amount": 15120.64,
+        "discounted_total": 15120.64,
+        "total_products": 1,
+        "total_quantity": 4,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5015,
+                "product_title": "Product 5015",
+                "quantity": 4,
+                "unit_price": 3780.16,
+                "total_amount": 15120.64,
+                "discount_percentage": 0,
+                "discounted_total": 15120.64
+            }
+        ]
+    },
+    {
+        "order_id": 12134,
+        "user_id": 228,
+        "total_amount": 40243.24,
+        "discounted_total": 32194.59,
+        "total_products": 2,
+        "total_quantity": 6,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5076,
+                "product_title": "Product 5076",
+                "quantity": 4,
+                "unit_price": 9620.14,
+                "total_amount": 38480.56,
+                "discount_percentage": 20,
+                "discounted_total": 30784.45
+            },
+            {
+                "line_number": 2,
+                "product_id": 5229,
+                "product_title": "Product 5229",
+                "quantity": 2,
+                "unit_price": 881.34,
+                "total_amount": 1762.68,
+                "discount_percentage": 20,
+                "discounted_total": 1410.14
+            }
+        ]
+    },
+    {
+        "order_id": 12135,
+        "user_id": 233,
+        "total_amount": 182552.92,
+        "discounted_total": 159663.09,
+        "total_products": 2,
+        "total_quantity": 6,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5056,
+                "product_title": "Product 5056",
+                "quantity": 4,
+                "unit_price": 34051.89,
+                "total_amount": 136207.56,
+                "discount_percentage": 10,
+                "discounted_total": 122586.8
+            },
+            {
+                "line_number": 2,
+                "product_id": 5141,
+                "product_title": "Product 5141",
+                "quantity": 2,
+                "unit_price": 23172.68,
+                "total_amount": 46345.36,
+                "discount_percentage": 20,
+                "discounted_total": 37076.29
+            }
+        ]
+    },
+    {
+        "order_id": 12136,
+        "user_id": 445,
+        "total_amount": 121146.71,
+        "discounted_total": 121146.71,
+        "total_products": 2,
+        "total_quantity": 4,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5084,
+                "product_title": "Product 5084",
+                "quantity": 3,
+                "unit_price": 32201.12,
+                "total_amount": 96603.36,
+                "discount_percentage": 0,
+                "discounted_total": 96603.36
+            },
+            {
+                "line_number": 2,
+                "product_id": 5066,
+                "product_title": "Product 5066",
+                "quantity": 1,
+                "unit_price": 24543.35,
+                "total_amount": 24543.35,
+                "discount_percentage": 0,
+                "discounted_total": 24543.35
+            }
+        ]
+    },
+    {
+        "order_id": 12137,
+        "user_id": 282,
+        "total_amount": 171149.19,
+        "discounted_total": 151489.09,
+        "total_products": 2,
+        "total_quantity": 6,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5283,
+                "product_title": "Product 5283",
+                "quantity": 3,
+                "unit_price": 20040.93,
+                "total_amount": 60122.79,
+                "discount_percentage": 5,
+                "discounted_total": 57116.65
+            },
+            {
+                "line_number": 2,
+                "product_id": 5245,
+                "product_title": "Product 5245",
+                "quantity": 3,
+                "unit_price": 37008.8,
+                "total_amount": 111026.4,
+                "discount_percentage": 15,
+                "discounted_total": 94372.44
+            }
+        ]
+    },
+    {
+        "order_id": 12138,
+        "user_id": 92,
+        "total_amount": 126845.88,
+        "discounted_total": 107819.0,
+        "total_products": 1,
+        "total_quantity": 3,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5223,
+                "product_title": "Product 5223",
+                "quantity": 3,
+                "unit_price": 42281.96,
+                "total_amount": 126845.88,
+                "discount_percentage": 15,
+                "discounted_total": 107819.0
+            }
+        ]
+    },
+    {
+        "order_id": 12139,
+        "user_id": 453,
+        "total_amount": 321969.96,
+        "discounted_total": 304311.65,
+        "total_products": 2,
+        "total_quantity": 8,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5018,
+                "product_title": "Product 5018",
+                "quantity": 3,
+                "unit_price": 29430.52,
+                "total_amount": 88291.56,
+                "discount_percentage": 20,
+                "discounted_total": 70633.25
+            },
+            {
+                "line_number": 2,
+                "product_id": 5145,
+                "product_title": "Product 5145",
+                "quantity": 5,
+                "unit_price": 46735.68,
+                "total_amount": 233678.4,
+                "discount_percentage": 0,
+                "discounted_total": 233678.4
+            }
+        ]
+    },
+    {
+        "order_id": 12140,
+        "user_id": 84,
+        "total_amount": 22319.68,
+        "discounted_total": 20357.13,
+        "total_products": 3,
+        "total_quantity": 4,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5029,
+                "product_title": "Product 5029",
+                "quantity": 1,
+                "unit_price": 4153.02,
+                "total_amount": 4153.02,
+                "discount_percentage": 0,
+                "discounted_total": 4153.02
+            },
+            {
+                "line_number": 2,
+                "product_id": 5068,
+                "product_title": "Product 5068",
+                "quantity": 2,
+                "unit_price": 5569.27,
+                "total_amount": 11138.54,
+                "discount_percentage": 5,
+                "discounted_total": 10581.61
+            },
+            {
+                "line_number": 3,
+                "product_id": 5255,
+                "product_title": "Product 5255",
+                "quantity": 1,
+                "unit_price": 7028.12,
+                "total_amount": 7028.12,
+                "discount_percentage": 20,
+                "discounted_total": 5622.5
+            }
+        ]
+    },
+    {
+        "order_id": 12141,
+        "user_id": 253,
+        "total_amount": 186190.62,
+        "discounted_total": 181877.45,
+        "total_products": 3,
+        "total_quantity": 7,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5121,
+                "product_title": "Product 5121",
+                "quantity": 3,
+                "unit_price": 13113.19,
+                "total_amount": 39339.57,
+                "discount_percentage": 10,
+                "discounted_total": 35405.61
+            },
+            {
+                "line_number": 2,
+                "product_id": 5048,
+                "product_title": "Product 5048",
+                "quantity": 1,
+                "unit_price": 2528.04,
+                "total_amount": 2528.04,
+                "discount_percentage": 15,
+                "discounted_total": 2148.83
+            },
+            {
+                "line_number": 3,
+                "product_id": 5185,
+                "product_title": "Product 5185",
+                "quantity": 3,
+                "unit_price": 48107.67,
+                "total_amount": 144323.01,
+                "discount_percentage": 0,
+                "discounted_total": 144323.01
+            }
+        ]
+    },
+    {
+        "order_id": 12142,
+        "user_id": 281,
+        "total_amount": 337940.38,
+        "discounted_total": 298179.06,
+        "total_products": 2,
+        "total_quantity": 9,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5280,
+                "product_title": "Product 5280",
+                "quantity": 5,
+                "unit_price": 45728.62,
+                "total_amount": 228643.1,
+                "discount_percentage": 15,
+                "discounted_total": 194346.64
+            },
+            {
+                "line_number": 2,
+                "product_id": 5032,
+                "product_title": "Product 5032",
+                "quantity": 4,
+                "unit_price": 27324.32,
+                "total_amount": 109297.28,
+                "discount_percentage": 5,
+                "discounted_total": 103832.42
+            }
+        ]
+    },
+    {
+        "order_id": 12143,
+        "user_id": 60,
+        "total_amount": 176496.08,
+        "discounted_total": 167671.28,
+        "total_products": 1,
+        "total_quantity": 4,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5107,
+                "product_title": "Product 5107",
+                "quantity": 4,
+                "unit_price": 44124.02,
+                "total_amount": 176496.08,
+                "discount_percentage": 5,
+                "discounted_total": 167671.28
+            }
+        ]
+    },
+    {
+        "order_id": 12144,
+        "user_id": 330,
+        "total_amount": 37543.78,
+        "discounted_total": 35772.34,
+        "total_products": 2,
+        "total_quantity": 2,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5117,
+                "product_title": "Product 5117",
+                "quantity": 1,
+                "unit_price": 8857.2,
+                "total_amount": 8857.2,
+                "discount_percentage": 20,
+                "discounted_total": 7085.76
+            },
+            {
+                "line_number": 2,
+                "product_id": 5123,
+                "product_title": "Product 5123",
+                "quantity": 1,
+                "unit_price": 28686.58,
+                "total_amount": 28686.58,
+                "discount_percentage": 0,
+                "discounted_total": 28686.58
+            }
+        ]
+    },
+    {
+        "order_id": 12145,
+        "user_id": 164,
+        "total_amount": 143651.87,
+        "discounted_total": 122255.45,
+        "total_products": 3,
+        "total_quantity": 5,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5116,
+                "product_title": "Product 5116",
+                "quantity": 1,
+                "unit_price": 39559.31,
+                "total_amount": 39559.31,
+                "discount_percentage": 5,
+                "discounted_total": 37581.34
+            },
+            {
+                "line_number": 2,
+                "product_id": 5246,
+                "product_title": "Product 5246",
+                "quantity": 2,
+                "unit_price": 4666.87,
+                "total_amount": 9333.74,
+                "discount_percentage": 5,
+                "discounted_total": 8867.05
+            },
+            {
+                "line_number": 3,
+                "product_id": 5022,
+                "product_title": "Product 5022",
+                "quantity": 2,
+                "unit_price": 47379.41,
+                "total_amount": 94758.82,
+                "discount_percentage": 20,
+                "discounted_total": 75807.06
+            }
+        ]
+    },
+    {
+        "order_id": 12146,
+        "user_id": 13,
+        "total_amount": 127063.25,
+        "discounted_total": 105587.33,
+        "total_products": 2,
+        "total_quantity": 4,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5199,
+                "product_title": "Product 5199",
+                "quantity": 1,
+                "unit_price": 48328.76,
+                "total_amount": 48328.76,
+                "discount_percentage": 20,
+                "discounted_total": 38663.01
+            },
+            {
+                "line_number": 2,
+                "product_id": 5203,
+                "product_title": "Product 5203",
+                "quantity": 3,
+                "unit_price": 26244.83,
+                "total_amount": 78734.49,
+                "discount_percentage": 15,
+                "discounted_total": 66924.32
+            }
+        ]
+    },
+    {
+        "order_id": 12147,
+        "user_id": 299,
+        "total_amount": 67856.24,
+        "discounted_total": 65041.03,
+        "total_products": 3,
+        "total_quantity": 8,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5213,
+                "product_title": "Product 5213",
+                "quantity": 1,
+                "unit_price": 40327.77,
+                "total_amount": 40327.77,
+                "discount_percentage": 5,
+                "discounted_total": 38311.38
+            },
+            {
+                "line_number": 2,
+                "product_id": 5282,
+                "product_title": "Product 5282",
+                "quantity": 5,
+                "unit_price": 2310.41,
+                "total_amount": 11552.05,
+                "discount_percentage": 0,
+                "discounted_total": 11552.05
+            },
+            {
+                "line_number": 3,
+                "product_id": 5035,
+                "product_title": "Product 5035",
+                "quantity": 2,
+                "unit_price": 7988.21,
+                "total_amount": 15976.42,
+                "discount_percentage": 5,
+                "discounted_total": 15177.6
+            }
+        ]
+    },
+    {
+        "order_id": 12148,
+        "user_id": 461,
+        "total_amount": 54686.46,
+        "discounted_total": 43749.17,
+        "total_products": 2,
+        "total_quantity": 4,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5004,
+                "product_title": "Product 5004",
+                "quantity": 1,
+                "unit_price": 40544.61,
+                "total_amount": 40544.61,
+                "discount_percentage": 20,
+                "discounted_total": 32435.69
+            },
+            {
+                "line_number": 2,
+                "product_id": 5179,
+                "product_title": "Product 5179",
+                "quantity": 3,
+                "unit_price": 4713.95,
+                "total_amount": 14141.85,
+                "discount_percentage": 20,
+                "discounted_total": 11313.48
+            }
+        ]
+    },
+    {
+        "order_id": 12149,
+        "user_id": 275,
+        "total_amount": 5041.74,
+        "discounted_total": 4789.65,
+        "total_products": 1,
+        "total_quantity": 2,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5204,
+                "product_title": "Product 5204",
+                "quantity": 2,
+                "unit_price": 2520.87,
+                "total_amount": 5041.74,
+                "discount_percentage": 5,
+                "discounted_total": 4789.65
+            }
+        ]
+    },
+    {
+        "order_id": 12150,
+        "user_id": 192,
+        "total_amount": 140207.04,
+        "discounted_total": 112165.63,
+        "total_products": 1,
+        "total_quantity": 3,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5145,
+                "product_title": "Product 5145",
+                "quantity": 3,
+                "unit_price": 46735.68,
+                "total_amount": 140207.04,
+                "discount_percentage": 20,
+                "discounted_total": 112165.63
+            }
+        ]
+    },
+    {
+        "order_id": 12151,
+        "user_id": 202,
+        "total_amount": 421515.49,
+        "discounted_total": 386206.19,
+        "total_products": 3,
+        "total_quantity": 11,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5199,
+                "product_title": "Product 5199",
+                "quantity": 5,
+                "unit_price": 48328.76,
+                "total_amount": 241643.8,
+                "discount_percentage": 10,
+                "discounted_total": 217479.42
+            },
+            {
+                "line_number": 2,
+                "product_id": 5082,
+                "product_title": "Product 5082",
+                "quantity": 3,
+                "unit_price": 45615.0,
+                "total_amount": 136845.0,
+                "discount_percentage": 5,
+                "discounted_total": 130002.75
+            },
+            {
+                "line_number": 3,
+                "product_id": 5104,
+                "product_title": "Product 5104",
+                "quantity": 3,
+                "unit_price": 14342.23,
+                "total_amount": 43026.69,
+                "discount_percentage": 10,
+                "discounted_total": 38724.02
+            }
+        ]
+    },
+    {
+        "order_id": 12152,
+        "user_id": 229,
+        "total_amount": 195675.32,
+        "discounted_total": 195675.32,
+        "total_products": 1,
+        "total_quantity": 4,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5147,
+                "product_title": "Product 5147",
+                "quantity": 4,
+                "unit_price": 48918.83,
+                "total_amount": 195675.32,
+                "discount_percentage": 0,
+                "discounted_total": 195675.32
+            }
+        ]
+    },
+    {
+        "order_id": 12153,
+        "user_id": 103,
+        "total_amount": 89236.27,
+        "discounted_total": 80793.54,
+        "total_products": 3,
+        "total_quantity": 4,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5263,
+                "product_title": "Product 5263",
+                "quantity": 2,
+                "unit_price": 6892.61,
+                "total_amount": 13785.22,
+                "discount_percentage": 0,
+                "discounted_total": 13785.22
+            },
+            {
+                "line_number": 2,
+                "product_id": 5208,
+                "product_title": "Product 5208",
+                "quantity": 1,
+                "unit_price": 46701.8,
+                "total_amount": 46701.8,
+                "discount_percentage": 15,
+                "discounted_total": 39696.53
+            },
+            {
+                "line_number": 3,
+                "product_id": 5105,
+                "product_title": "Product 5105",
+                "quantity": 1,
+                "unit_price": 28749.25,
+                "total_amount": 28749.25,
+                "discount_percentage": 5,
+                "discounted_total": 27311.79
+            }
+        ]
+    },
+    {
+        "order_id": 12154,
+        "user_id": 112,
+        "total_amount": 224484.79,
+        "discounted_total": 196206.25,
+        "total_products": 3,
+        "total_quantity": 9,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5153,
+                "product_title": "Product 5153",
+                "quantity": 3,
+                "unit_price": 48926.69,
+                "total_amount": 146780.07,
+                "discount_percentage": 15,
+                "discounted_total": 124763.06
+            },
+            {
+                "line_number": 2,
+                "product_id": 5110,
+                "product_title": "Product 5110",
+                "quantity": 1,
+                "unit_price": 30178.87,
+                "total_amount": 30178.87,
+                "discount_percentage": 5,
+                "discounted_total": 28669.93
+            },
+            {
+                "line_number": 3,
+                "product_id": 5156,
+                "product_title": "Product 5156",
+                "quantity": 5,
+                "unit_price": 9505.17,
+                "total_amount": 47525.85,
+                "discount_percentage": 10,
+                "discounted_total": 42773.26
+            }
+        ]
+    },
+    {
+        "order_id": 12155,
+        "user_id": 369,
+        "total_amount": 213115.69,
+        "discounted_total": 188257.01,
+        "total_products": 3,
+        "total_quantity": 9,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5013,
+                "product_title": "Product 5013",
+                "quantity": 2,
+                "unit_price": 19968.18,
+                "total_amount": 39936.36,
+                "discount_percentage": 5,
+                "discounted_total": 37939.54
+            },
+            {
+                "line_number": 2,
+                "product_id": 5159,
+                "product_title": "Product 5159",
+                "quantity": 3,
+                "unit_price": 10383.47,
+                "total_amount": 31150.41,
+                "discount_percentage": 5,
+                "discounted_total": 29592.89
+            },
+            {
+                "line_number": 3,
+                "product_id": 5007,
+                "product_title": "Product 5007",
+                "quantity": 4,
+                "unit_price": 35507.23,
+                "total_amount": 142028.92,
+                "discount_percentage": 15,
+                "discounted_total": 120724.58
+            }
+        ]
+    },
+    {
+        "order_id": 12156,
+        "user_id": 288,
+        "total_amount": 153783.52,
+        "discounted_total": 143260.77,
+        "total_products": 2,
+        "total_quantity": 9,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5235,
+                "product_title": "Product 5235",
+                "quantity": 5,
+                "unit_price": 25089.56,
+                "total_amount": 125447.8,
+                "discount_percentage": 5,
+                "discounted_total": 119175.41
+            },
+            {
+                "line_number": 2,
+                "product_id": 5201,
+                "product_title": "Product 5201",
+                "quantity": 4,
+                "unit_price": 7083.93,
+                "total_amount": 28335.72,
+                "discount_percentage": 15,
+                "discounted_total": 24085.36
+            }
+        ]
+    },
+    {
+        "order_id": 12157,
+        "user_id": 439,
+        "total_amount": 306433.16,
+        "discounted_total": 306433.16,
+        "total_products": 3,
+        "total_quantity": 11,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5147,
+                "product_title": "Product 5147",
+                "quantity": 5,
+                "unit_price": 48918.83,
+                "total_amount": 244594.15,
+                "discount_percentage": 0,
+                "discounted_total": 244594.15
+            },
+            {
+                "line_number": 2,
+                "product_id": 5128,
+                "product_title": "Product 5128",
+                "quantity": 1,
+                "unit_price": 30769.81,
+                "total_amount": 30769.81,
+                "discount_percentage": 0,
+                "discounted_total": 30769.81
+            },
+            {
+                "line_number": 3,
+                "product_id": 5040,
+                "product_title": "Product 5040",
+                "quantity": 5,
+                "unit_price": 6213.84,
+                "total_amount": 31069.2,
+                "discount_percentage": 0,
+                "discounted_total": 31069.2
+            }
+        ]
+    },
+    {
+        "order_id": 12158,
+        "user_id": 228,
+        "total_amount": 23172.68,
+        "discounted_total": 20855.41,
+        "total_products": 1,
+        "total_quantity": 1,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5141,
+                "product_title": "Product 5141",
+                "quantity": 1,
+                "unit_price": 23172.68,
+                "total_amount": 23172.68,
+                "discount_percentage": 10,
+                "discounted_total": 20855.41
+            }
+        ]
+    },
+    {
+        "order_id": 12159,
+        "user_id": 331,
+        "total_amount": 154326.6,
+        "discounted_total": 147484.35,
+        "total_products": 2,
+        "total_quantity": 4,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5291,
+                "product_title": "Product 5291",
+                "quantity": 1,
+                "unit_price": 17481.6,
+                "total_amount": 17481.6,
+                "discount_percentage": 0,
+                "discounted_total": 17481.6
+            },
+            {
+                "line_number": 2,
+                "product_id": 5082,
+                "product_title": "Product 5082",
+                "quantity": 3,
+                "unit_price": 45615.0,
+                "total_amount": 136845.0,
+                "discount_percentage": 5,
+                "discounted_total": 130002.75
+            }
+        ]
+    },
+    {
+        "order_id": 12160,
+        "user_id": 144,
+        "total_amount": 143906.88,
+        "discounted_total": 143906.88,
+        "total_products": 1,
+        "total_quantity": 3,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5217,
+                "product_title": "Product 5217",
+                "quantity": 3,
+                "unit_price": 47968.96,
+                "total_amount": 143906.88,
+                "discount_percentage": 0,
+                "discounted_total": 143906.88
+            }
+        ]
+    },
+    {
+        "order_id": 12161,
+        "user_id": 135,
+        "total_amount": 177416.29,
+        "discounted_total": 170077.29,
+        "total_products": 2,
+        "total_quantity": 4,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5012,
+                "product_title": "Product 5012",
+                "quantity": 1,
+                "unit_price": 30636.22,
+                "total_amount": 30636.22,
+                "discount_percentage": 0,
+                "discounted_total": 30636.22
+            },
+            {
+                "line_number": 2,
+                "product_id": 5153,
+                "product_title": "Product 5153",
+                "quantity": 3,
+                "unit_price": 48926.69,
+                "total_amount": 146780.07,
+                "discount_percentage": 5,
+                "discounted_total": 139441.07
+            }
+        ]
+    },
+    {
+        "order_id": 12162,
+        "user_id": 58,
+        "total_amount": 89454.05,
+        "discounted_total": 85141.66,
+        "total_products": 2,
+        "total_quantity": 3,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5105,
+                "product_title": "Product 5105",
+                "quantity": 1,
+                "unit_price": 28749.25,
+                "total_amount": 28749.25,
+                "discount_percentage": 15,
+                "discounted_total": 24436.86
+            },
+            {
+                "line_number": 2,
+                "product_id": 5062,
+                "product_title": "Product 5062",
+                "quantity": 2,
+                "unit_price": 30352.4,
+                "total_amount": 60704.8,
+                "discount_percentage": 0,
+                "discounted_total": 60704.8
+            }
+        ]
+    },
+    {
+        "order_id": 12163,
+        "user_id": 356,
+        "total_amount": 52452.76,
+        "discounted_total": 41962.21,
+        "total_products": 1,
+        "total_quantity": 4,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5121,
+                "product_title": "Product 5121",
+                "quantity": 4,
+                "unit_price": 13113.19,
+                "total_amount": 52452.76,
+                "discount_percentage": 20,
+                "discounted_total": 41962.21
+            }
+        ]
+    },
+    {
+        "order_id": 12164,
+        "user_id": 204,
+        "total_amount": 205874.62,
+        "discounted_total": 188229.66,
+        "total_products": 3,
+        "total_quantity": 8,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5140,
+                "product_title": "Product 5140",
+                "quantity": 5,
+                "unit_price": 20829.69,
+                "total_amount": 104148.45,
+                "discount_percentage": 15,
+                "discounted_total": 88526.18
+            },
+            {
+                "line_number": 2,
+                "product_id": 5139,
+                "product_title": "Product 5139",
+                "quantity": 1,
+                "unit_price": 40453.73,
+                "total_amount": 40453.73,
+                "discount_percentage": 5,
+                "discounted_total": 38431.04
+            },
+            {
+                "line_number": 3,
+                "product_id": 5012,
+                "product_title": "Product 5012",
+                "quantity": 2,
+                "unit_price": 30636.22,
+                "total_amount": 61272.44,
+                "discount_percentage": 0,
+                "discounted_total": 61272.44
+            }
+        ]
+    },
+    {
+        "order_id": 12165,
+        "user_id": 296,
+        "total_amount": 96636.08,
+        "discounted_total": 89926.66,
+        "total_products": 3,
+        "total_quantity": 10,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5194,
+                "product_title": "Product 5194",
+                "quantity": 4,
+                "unit_price": 7381.54,
+                "total_amount": 29526.16,
+                "discount_percentage": 15,
+                "discounted_total": 25097.24
+            },
+            {
+                "line_number": 2,
+                "product_id": 5016,
+                "product_title": "Product 5016",
+                "quantity": 4,
+                "unit_price": 3800.83,
+                "total_amount": 15203.32,
+                "discount_percentage": 15,
+                "discounted_total": 12922.82
+            },
+            {
+                "line_number": 3,
+                "product_id": 5020,
+                "product_title": "Product 5020",
+                "quantity": 2,
+                "unit_price": 25953.3,
+                "total_amount": 51906.6,
+                "discount_percentage": 0,
+                "discounted_total": 51906.6
+            }
+        ]
+    },
+    {
+        "order_id": 12166,
+        "user_id": 369,
+        "total_amount": 36958.23,
+        "discounted_total": 33262.41,
+        "total_products": 1,
+        "total_quantity": 3,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5033,
+                "product_title": "Product 5033",
+                "quantity": 3,
+                "unit_price": 12319.41,
+                "total_amount": 36958.23,
+                "discount_percentage": 10,
+                "discounted_total": 33262.41
+            }
+        ]
+    },
+    {
+        "order_id": 12167,
+        "user_id": 354,
+        "total_amount": 26142.99,
+        "discounted_total": 24118.73,
+        "total_products": 2,
+        "total_quantity": 3,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5104,
+                "product_title": "Product 5104",
+                "quantity": 1,
+                "unit_price": 14342.23,
+                "total_amount": 14342.23,
+                "discount_percentage": 10,
+                "discounted_total": 12908.01
+            },
+            {
+                "line_number": 2,
+                "product_id": 5137,
+                "product_title": "Product 5137",
+                "quantity": 2,
+                "unit_price": 5900.38,
+                "total_amount": 11800.76,
+                "discount_percentage": 5,
+                "discounted_total": 11210.72
+            }
+        ]
+    },
+    {
+        "order_id": 12168,
+        "user_id": 406,
+        "total_amount": 134777.45,
+        "discounted_total": 114560.83,
+        "total_products": 2,
+        "total_quantity": 10,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5001,
+                "product_title": "Product 5001",
+                "quantity": 5,
+                "unit_price": 14350.29,
+                "total_amount": 71751.45,
+                "discount_percentage": 15,
+                "discounted_total": 60988.73
+            },
+            {
+                "line_number": 2,
+                "product_id": 5023,
+                "product_title": "Product 5023",
+                "quantity": 5,
+                "unit_price": 12605.2,
+                "total_amount": 63026.0,
+                "discount_percentage": 15,
+                "discounted_total": 53572.1
+            }
+        ]
+    },
+    {
+        "order_id": 12169,
+        "user_id": 46,
+        "total_amount": 14286.24,
+        "discounted_total": 12857.62,
+        "total_products": 1,
+        "total_quantity": 3,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5025,
+                "product_title": "Product 5025",
+                "quantity": 3,
+                "unit_price": 4762.08,
+                "total_amount": 14286.24,
+                "discount_percentage": 10,
+                "discounted_total": 12857.62
+            }
+        ]
+    },
+    {
+        "order_id": 12170,
+        "user_id": 75,
+        "total_amount": 274163.95,
+        "discounted_total": 251241.77,
+        "total_products": 3,
+        "total_quantity": 13,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5189,
+                "product_title": "Product 5189",
+                "quantity": 5,
+                "unit_price": 26729.14,
+                "total_amount": 133645.7,
+                "discount_percentage": 5,
+                "discounted_total": 126963.42
+            },
+            {
+                "line_number": 2,
+                "product_id": 5234,
+                "product_title": "Product 5234",
+                "quantity": 3,
+                "unit_price": 39545.85,
+                "total_amount": 118637.55,
+                "discount_percentage": 10,
+                "discounted_total": 106773.79
+            },
+            {
+                "line_number": 3,
+                "product_id": 5242,
+                "product_title": "Product 5242",
+                "quantity": 5,
+                "unit_price": 4376.14,
+                "total_amount": 21880.7,
+                "discount_percentage": 20,
+                "discounted_total": 17504.56
+            }
+        ]
+    },
+    {
+        "order_id": 12171,
+        "user_id": 240,
+        "total_amount": 130935.96,
+        "discounted_total": 114526.34,
+        "total_products": 2,
+        "total_quantity": 6,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5178,
+                "product_title": "Product 5178",
+                "quantity": 2,
+                "unit_price": 16580.12,
+                "total_amount": 33160.24,
+                "discount_percentage": 20,
+                "discounted_total": 26528.19
+            },
+            {
+                "line_number": 2,
+                "product_id": 5209,
+                "product_title": "Product 5209",
+                "quantity": 4,
+                "unit_price": 24443.93,
+                "total_amount": 97775.72,
+                "discount_percentage": 10,
+                "discounted_total": 87998.15
+            }
+        ]
+    },
+    {
+        "order_id": 12172,
+        "user_id": 493,
+        "total_amount": 65425.32,
+        "discounted_total": 56188.31,
+        "total_products": 2,
+        "total_quantity": 8,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5150,
+                "product_title": "Product 5150",
+                "quantity": 4,
+                "unit_price": 6736.19,
+                "total_amount": 26944.76,
+                "discount_percentage": 20,
+                "discounted_total": 21555.81
+            },
+            {
+                "line_number": 2,
+                "product_id": 5076,
+                "product_title": "Product 5076",
+                "quantity": 4,
+                "unit_price": 9620.14,
+                "total_amount": 38480.56,
+                "discount_percentage": 10,
+                "discounted_total": 34632.5
+            }
+        ]
+    },
+    {
+        "order_id": 12173,
+        "user_id": 231,
+        "total_amount": 112528.32,
+        "discounted_total": 98147.88,
+        "total_products": 2,
+        "total_quantity": 5,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5045,
+                "product_title": "Product 5045",
+                "quantity": 2,
+                "unit_price": 24988.11,
+                "total_amount": 49976.22,
+                "discount_percentage": 10,
+                "discounted_total": 44978.6
+            },
+            {
+                "line_number": 2,
+                "product_id": 5130,
+                "product_title": "Product 5130",
+                "quantity": 3,
+                "unit_price": 20850.7,
+                "total_amount": 62552.1,
+                "discount_percentage": 15,
+                "discounted_total": 53169.28
+            }
+        ]
+    },
+    {
+        "order_id": 12174,
+        "user_id": 436,
+        "total_amount": 461663.05,
+        "discounted_total": 426735.05,
+        "total_products": 3,
+        "total_quantity": 15,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5085,
+                "product_title": "Product 5085",
+                "quantity": 5,
+                "unit_price": 24260.59,
+                "total_amount": 121302.95,
+                "discount_percentage": 5,
+                "discounted_total": 115237.8
+            },
+            {
+                "line_number": 2,
+                "product_id": 5022,
+                "product_title": "Product 5022",
+                "quantity": 5,
+                "unit_price": 47379.41,
+                "total_amount": 236897.05,
+                "discount_percentage": 10,
+                "discounted_total": 213207.35
+            },
+            {
+                "line_number": 3,
+                "product_id": 5176,
+                "product_title": "Product 5176",
+                "quantity": 5,
+                "unit_price": 20692.61,
+                "total_amount": 103463.05,
+                "discount_percentage": 5,
+                "discounted_total": 98289.9
+            }
+        ]
+    },
+    {
+        "order_id": 12175,
+        "user_id": 267,
+        "total_amount": 185210.18,
+        "discounted_total": 174985.7,
+        "total_products": 3,
+        "total_quantity": 7,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5072,
+                "product_title": "Product 5072",
+                "quantity": 1,
+                "unit_price": 11454.41,
+                "total_amount": 11454.41,
+                "discount_percentage": 15,
+                "discounted_total": 9736.25
+            },
+            {
+                "line_number": 2,
+                "product_id": 5106,
+                "product_title": "Product 5106",
+                "quantity": 1,
+                "unit_price": 42531.62,
+                "total_amount": 42531.62,
+                "discount_percentage": 20,
+                "discounted_total": 34025.3
+            },
+            {
+                "line_number": 3,
+                "product_id": 5203,
+                "product_title": "Product 5203",
+                "quantity": 5,
+                "unit_price": 26244.83,
+                "total_amount": 131224.15,
+                "discount_percentage": 0,
+                "discounted_total": 131224.15
+            }
+        ]
+    },
+    {
+        "order_id": 12176,
+        "user_id": 479,
+        "total_amount": 1227.0,
+        "discounted_total": 1104.3,
+        "total_products": 1,
+        "total_quantity": 1,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5295,
+                "product_title": "Product 5295",
+                "quantity": 1,
+                "unit_price": 1227.0,
+                "total_amount": 1227.0,
+                "discount_percentage": 10,
+                "discounted_total": 1104.3
+            }
+        ]
+    },
+    {
+        "order_id": 12177,
+        "user_id": 268,
+        "total_amount": 227986.96,
+        "discounted_total": 209673.85,
+        "total_products": 3,
+        "total_quantity": 12,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5085,
+                "product_title": "Product 5085",
+                "quantity": 4,
+                "unit_price": 24260.59,
+                "total_amount": 97042.36,
+                "discount_percentage": 0,
+                "discounted_total": 97042.36
+            },
+            {
+                "line_number": 2,
+                "product_id": 5117,
+                "product_title": "Product 5117",
+                "quantity": 3,
+                "unit_price": 8857.2,
+                "total_amount": 26571.6,
+                "discount_percentage": 10,
+                "discounted_total": 23914.44
+            },
+            {
+                "line_number": 3,
+                "product_id": 5172,
+                "product_title": "Product 5172",
+                "quantity": 5,
+                "unit_price": 20874.6,
+                "total_amount": 104373.0,
+                "discount_percentage": 15,
+                "discounted_total": 88717.05
+            }
+        ]
+    },
+    {
+        "order_id": 12178,
+        "user_id": 428,
+        "total_amount": 296571.08,
+        "discounted_total": 267986.54,
+        "total_products": 3,
+        "total_quantity": 8,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5202,
+                "product_title": "Product 5202",
+                "quantity": 3,
+                "unit_price": 45853.28,
+                "total_amount": 137559.84,
+                "discount_percentage": 15,
+                "discounted_total": 116925.86
+            },
+            {
+                "line_number": 2,
+                "product_id": 5113,
+                "product_title": "Product 5113",
+                "quantity": 1,
+                "unit_price": 23454.24,
+                "total_amount": 23454.24,
+                "discount_percentage": 5,
+                "discounted_total": 22281.53
+            },
+            {
+                "line_number": 3,
+                "product_id": 5296,
+                "product_title": "Product 5296",
+                "quantity": 4,
+                "unit_price": 33889.25,
+                "total_amount": 135557.0,
+                "discount_percentage": 5,
+                "discounted_total": 128779.15
+            }
+        ]
+    },
+    {
+        "order_id": 12179,
+        "user_id": 387,
+        "total_amount": 115262.38,
+        "discounted_total": 109730.27,
+        "total_products": 3,
+        "total_quantity": 6,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5097,
+                "product_title": "Product 5097",
+                "quantity": 1,
+                "unit_price": 12040.18,
+                "total_amount": 12040.18,
+                "discount_percentage": 15,
+                "discounted_total": 10234.15
+            },
+            {
+                "line_number": 2,
+                "product_id": 5001,
+                "product_title": "Product 5001",
+                "quantity": 2,
+                "unit_price": 14350.29,
+                "total_amount": 28700.58,
+                "discount_percentage": 0,
+                "discounted_total": 28700.58
+            },
+            {
+                "line_number": 3,
+                "product_id": 5259,
+                "product_title": "Product 5259",
+                "quantity": 3,
+                "unit_price": 24840.54,
+                "total_amount": 74521.62,
+                "discount_percentage": 5,
+                "discounted_total": 70795.54
+            }
+        ]
+    },
+    {
+        "order_id": 12180,
+        "user_id": 9,
+        "total_amount": 126364.33,
+        "discounted_total": 126364.33,
+        "total_products": 2,
+        "total_quantity": 7,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5156,
+                "product_title": "Product 5156",
+                "quantity": 5,
+                "unit_price": 9505.17,
+                "total_amount": 47525.85,
+                "discount_percentage": 0,
+                "discounted_total": 47525.85
+            },
+            {
+                "line_number": 2,
+                "product_id": 5108,
+                "product_title": "Product 5108",
+                "quantity": 2,
+                "unit_price": 39419.24,
+                "total_amount": 78838.48,
+                "discount_percentage": 0,
+                "discounted_total": 78838.48
+            }
+        ]
+    },
+    {
+        "order_id": 12181,
+        "user_id": 96,
+        "total_amount": 6454.62,
+        "discounted_total": 6131.89,
+        "total_products": 1,
+        "total_quantity": 1,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5152,
+                "product_title": "Product 5152",
+                "quantity": 1,
+                "unit_price": 6454.62,
+                "total_amount": 6454.62,
+                "discount_percentage": 5,
+                "discounted_total": 6131.89
+            }
+        ]
+    },
+    {
+        "order_id": 12182,
+        "user_id": 358,
+        "total_amount": 287708.08,
+        "discounted_total": 284512.8,
+        "total_products": 3,
+        "total_quantity": 12,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5037,
+                "product_title": "Product 5037",
+                "quantity": 4,
+                "unit_price": 43088.11,
+                "total_amount": 172352.44,
+                "discount_percentage": 0,
+                "discounted_total": 172352.44
+            },
+            {
+                "line_number": 2,
+                "product_id": 5035,
+                "product_title": "Product 5035",
+                "quantity": 4,
+                "unit_price": 7988.21,
+                "total_amount": 31952.84,
+                "discount_percentage": 10,
+                "discounted_total": 28757.56
+            },
+            {
+                "line_number": 3,
+                "product_id": 5130,
+                "product_title": "Product 5130",
+                "quantity": 4,
+                "unit_price": 20850.7,
+                "total_amount": 83402.8,
+                "discount_percentage": 0,
+                "discounted_total": 83402.8
+            }
+        ]
+    },
+    {
+        "order_id": 12183,
+        "user_id": 471,
+        "total_amount": 385525.09,
+        "discounted_total": 323794.49,
+        "total_products": 3,
+        "total_quantity": 11,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5154,
+                "product_title": "Product 5154",
+                "quantity": 3,
+                "unit_price": 27267.82,
+                "total_amount": 81803.46,
+                "discount_percentage": 5,
+                "discounted_total": 77713.29
+            },
+            {
+                "line_number": 2,
+                "product_id": 5176,
+                "product_title": "Product 5176",
+                "quantity": 3,
+                "unit_price": 20692.61,
+                "total_amount": 62077.83,
+                "discount_percentage": 15,
+                "discounted_total": 52766.16
+            },
+            {
+                "line_number": 3,
+                "product_id": 5199,
+                "product_title": "Product 5199",
+                "quantity": 5,
+                "unit_price": 48328.76,
+                "total_amount": 241643.8,
+                "discount_percentage": 20,
+                "discounted_total": 193315.04
+            }
+        ]
+    },
+    {
+        "order_id": 12184,
+        "user_id": 16,
+        "total_amount": 91368.95,
+        "discounted_total": 79863.09,
+        "total_products": 2,
+        "total_quantity": 4,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5022,
+                "product_title": "Product 5022",
+                "quantity": 1,
+                "unit_price": 47379.41,
+                "total_amount": 47379.41,
+                "discount_percentage": 15,
+                "discounted_total": 40272.5
+            },
+            {
+                "line_number": 2,
+                "product_id": 5252,
+                "product_title": "Product 5252",
+                "quantity": 3,
+                "unit_price": 14663.18,
+                "total_amount": 43989.54,
+                "discount_percentage": 10,
+                "discounted_total": 39590.59
+            }
+        ]
+    },
+    {
+        "order_id": 12185,
+        "user_id": 318,
+        "total_amount": 345159.8,
+        "discounted_total": 311811.96,
+        "total_products": 2,
+        "total_quantity": 9,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5243,
+                "product_title": "Product 5243",
+                "quantity": 5,
+                "unit_price": 35684.12,
+                "total_amount": 178420.6,
+                "discount_percentage": 0,
+                "discounted_total": 178420.6
+            },
+            {
+                "line_number": 2,
+                "product_id": 5197,
+                "product_title": "Product 5197",
+                "quantity": 4,
+                "unit_price": 41684.8,
+                "total_amount": 166739.2,
+                "discount_percentage": 20,
+                "discounted_total": 133391.36
+            }
+        ]
+    },
+    {
+        "order_id": 12186,
+        "user_id": 244,
+        "total_amount": 163981.56,
+        "discounted_total": 163981.56,
+        "total_products": 2,
+        "total_quantity": 8,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5252,
+                "product_title": "Product 5252",
+                "quantity": 4,
+                "unit_price": 14663.18,
+                "total_amount": 58652.72,
+                "discount_percentage": 0,
+                "discounted_total": 58652.72
+            },
+            {
+                "line_number": 2,
+                "product_id": 5014,
+                "product_title": "Product 5014",
+                "quantity": 4,
+                "unit_price": 26332.21,
+                "total_amount": 105328.84,
+                "discount_percentage": 0,
+                "discounted_total": 105328.84
+            }
+        ]
+    },
+    {
+        "order_id": 12187,
+        "user_id": 195,
+        "total_amount": 47313.57,
+        "discounted_total": 44695.08,
+        "total_products": 2,
+        "total_quantity": 2,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5279,
+                "product_title": "Product 5279",
+                "quantity": 1,
+                "unit_price": 44785.53,
+                "total_amount": 44785.53,
+                "discount_percentage": 5,
+                "discounted_total": 42546.25
+            },
+            {
+                "line_number": 2,
+                "product_id": 5048,
+                "product_title": "Product 5048",
+                "quantity": 1,
+                "unit_price": 2528.04,
+                "total_amount": 2528.04,
+                "discount_percentage": 15,
+                "discounted_total": 2148.83
+            }
+        ]
+    },
+    {
+        "order_id": 12188,
+        "user_id": 315,
+        "total_amount": 150756.29,
+        "discounted_total": 127153.58,
+        "total_products": 3,
+        "total_quantity": 8,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5173,
+                "product_title": "Product 5173",
+                "quantity": 1,
+                "unit_price": 9275.56,
+                "total_amount": 9275.56,
+                "discount_percentage": 10,
+                "discounted_total": 8348.0
+            },
+            {
+                "line_number": 2,
+                "product_id": 5124,
+                "product_title": "Product 5124",
+                "quantity": 3,
+                "unit_price": 34669.15,
+                "total_amount": 104007.45,
+                "discount_percentage": 20,
+                "discounted_total": 83205.96
+            },
+            {
+                "line_number": 3,
+                "product_id": 5241,
+                "product_title": "Product 5241",
+                "quantity": 4,
+                "unit_price": 9368.32,
+                "total_amount": 37473.28,
+                "discount_percentage": 5,
+                "discounted_total": 35599.62
+            }
+        ]
+    },
+    {
+        "order_id": 12189,
+        "user_id": 228,
+        "total_amount": 102846.56,
+        "discounted_total": 82277.24,
+        "total_products": 2,
+        "total_quantity": 3,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5049,
+                "product_title": "Product 5049",
+                "quantity": 2,
+                "unit_price": 44128.74,
+                "total_amount": 88257.48,
+                "discount_percentage": 20,
+                "discounted_total": 70605.98
+            },
+            {
+                "line_number": 2,
+                "product_id": 5006,
+                "product_title": "Product 5006",
+                "quantity": 1,
+                "unit_price": 14589.08,
+                "total_amount": 14589.08,
+                "discount_percentage": 20,
+                "discounted_total": 11671.26
+            }
+        ]
+    },
+    {
+        "order_id": 12190,
+        "user_id": 141,
+        "total_amount": 25319.64,
+        "discounted_total": 21521.69,
+        "total_products": 1,
+        "total_quantity": 2,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5258,
+                "product_title": "Product 5258",
+                "quantity": 2,
+                "unit_price": 12659.82,
+                "total_amount": 25319.64,
+                "discount_percentage": 15,
+                "discounted_total": 21521.69
+            }
+        ]
+    },
+    {
+        "order_id": 12191,
+        "user_id": 90,
+        "total_amount": 444910.31,
+        "discounted_total": 414714.92,
+        "total_products": 3,
+        "total_quantity": 11,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5290,
+                "product_title": "Product 5290",
+                "quantity": 1,
+                "unit_price": 5891.86,
+                "total_amount": 5891.86,
+                "discount_percentage": 10,
+                "discounted_total": 5302.67
+            },
+            {
+                "line_number": 2,
+                "product_id": 5199,
+                "product_title": "Product 5199",
+                "quantity": 5,
+                "unit_price": 48328.76,
+                "total_amount": 241643.8,
+                "discount_percentage": 0,
+                "discounted_total": 241643.8
+            },
+            {
+                "line_number": 3,
+                "product_id": 5275,
+                "product_title": "Product 5275",
+                "quantity": 5,
+                "unit_price": 39474.93,
+                "total_amount": 197374.65,
+                "discount_percentage": 15,
+                "discounted_total": 167768.45
+            }
+        ]
+    },
+    {
+        "order_id": 12192,
+        "user_id": 219,
+        "total_amount": 170011.43,
+        "discounted_total": 153010.29,
+        "total_products": 2,
+        "total_quantity": 6,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5151,
+                "product_title": "Product 5151",
+                "quantity": 1,
+                "unit_price": 9005.83,
+                "total_amount": 9005.83,
+                "discount_percentage": 10,
+                "discounted_total": 8105.25
+            },
+            {
+                "line_number": 2,
+                "product_id": 5084,
+                "product_title": "Product 5084",
+                "quantity": 5,
+                "unit_price": 32201.12,
+                "total_amount": 161005.6,
+                "discount_percentage": 10,
+                "discounted_total": 144905.04
+            }
+        ]
+    },
+    {
+        "order_id": 12193,
+        "user_id": 247,
+        "total_amount": 10446.35,
+        "discounted_total": 9924.03,
+        "total_products": 1,
+        "total_quantity": 1,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5080,
+                "product_title": "Product 5080",
+                "quantity": 1,
+                "unit_price": 10446.35,
+                "total_amount": 10446.35,
+                "discount_percentage": 5,
+                "discounted_total": 9924.03
+            }
+        ]
+    },
+    {
+        "order_id": 12194,
+        "user_id": 155,
+        "total_amount": 157941.44,
+        "discounted_total": 151787.48,
+        "total_products": 2,
+        "total_quantity": 8,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5128,
+                "product_title": "Product 5128",
+                "quantity": 4,
+                "unit_price": 30769.81,
+                "total_amount": 123079.24,
+                "discount_percentage": 5,
+                "discounted_total": 116925.28
+            },
+            {
+                "line_number": 2,
+                "product_id": 5003,
+                "product_title": "Product 5003",
+                "quantity": 4,
+                "unit_price": 8715.55,
+                "total_amount": 34862.2,
+                "discount_percentage": 0,
+                "discounted_total": 34862.2
+            }
+        ]
+    },
+    {
+        "order_id": 12195,
+        "user_id": 433,
+        "total_amount": 107874.15,
+        "discounted_total": 86299.32,
+        "total_products": 1,
+        "total_quantity": 3,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5115,
+                "product_title": "Product 5115",
+                "quantity": 3,
+                "unit_price": 35958.05,
+                "total_amount": 107874.15,
+                "discount_percentage": 20,
+                "discounted_total": 86299.32
+            }
+        ]
+    },
+    {
+        "order_id": 12196,
+        "user_id": 68,
+        "total_amount": 97805.07,
+        "discounted_total": 94983.16,
+        "total_products": 2,
+        "total_quantity": 3,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5118,
+                "product_title": "Product 5118",
+                "quantity": 1,
+                "unit_price": 41366.79,
+                "total_amount": 41366.79,
+                "discount_percentage": 0,
+                "discounted_total": 41366.79
+            },
+            {
+                "line_number": 2,
+                "product_id": 5228,
+                "product_title": "Product 5228",
+                "quantity": 2,
+                "unit_price": 28219.14,
+                "total_amount": 56438.28,
+                "discount_percentage": 5,
+                "discounted_total": 53616.37
+            }
+        ]
+    },
+    {
+        "order_id": 12197,
+        "user_id": 326,
+        "total_amount": 406462.34,
+        "discounted_total": 373803.38,
+        "total_products": 3,
+        "total_quantity": 13,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5289,
+                "product_title": "Product 5289",
+                "quantity": 4,
+                "unit_price": 24190.28,
+                "total_amount": 96761.12,
+                "discount_percentage": 10,
+                "discounted_total": 87085.01
+            },
+            {
+                "line_number": 2,
+                "product_id": 5013,
+                "product_title": "Product 5013",
+                "quantity": 4,
+                "unit_price": 19968.18,
+                "total_amount": 79872.72,
+                "discount_percentage": 0,
+                "discounted_total": 79872.72
+            },
+            {
+                "line_number": 3,
+                "product_id": 5225,
+                "product_title": "Product 5225",
+                "quantity": 5,
+                "unit_price": 45965.7,
+                "total_amount": 229828.5,
+                "discount_percentage": 10,
+                "discounted_total": 206845.65
+            }
+        ]
+    },
+    {
+        "order_id": 12198,
+        "user_id": 34,
+        "total_amount": 204018.8,
+        "discounted_total": 194019.6,
+        "total_products": 3,
+        "total_quantity": 9,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5055,
+                "product_title": "Product 5055",
+                "quantity": 1,
+                "unit_price": 22572.68,
+                "total_amount": 22572.68,
+                "discount_percentage": 10,
+                "discounted_total": 20315.41
+            },
+            {
+                "line_number": 2,
+                "product_id": 5215,
+                "product_title": "Product 5215",
+                "quantity": 4,
+                "unit_price": 9677.41,
+                "total_amount": 38709.64,
+                "discount_percentage": 20,
+                "discounted_total": 30967.71
+            },
+            {
+                "line_number": 3,
+                "product_id": 5243,
+                "product_title": "Product 5243",
+                "quantity": 4,
+                "unit_price": 35684.12,
+                "total_amount": 142736.48,
+                "discount_percentage": 0,
+                "discounted_total": 142736.48
+            }
+        ]
+    },
+    {
+        "order_id": 12199,
+        "user_id": 206,
+        "total_amount": 135462.36,
+        "discounted_total": 115143.01,
+        "total_products": 1,
+        "total_quantity": 3,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5135,
+                "product_title": "Product 5135",
+                "quantity": 3,
+                "unit_price": 45154.12,
+                "total_amount": 135462.36,
+                "discount_percentage": 15,
+                "discounted_total": 115143.01
+            }
+        ]
+    },
+    {
+        "order_id": 12200,
+        "user_id": 229,
+        "total_amount": 123194.92,
+        "discounted_total": 111160.14,
+        "total_products": 3,
+        "total_quantity": 4,
+        "products": [
+            {
+                "line_number": 1,
+                "product_id": 5125,
+                "product_title": "Product 5125",
+                "quantity": 1,
+                "unit_price": 23323.21,
+                "total_amount": 23323.21,
+                "discount_percentage": 5,
+                "discounted_total": 22157.05
+            },
+            {
+                "line_number": 2,
+                "product_id": 5071,
+                "product_title": "Product 5071",
+                "quantity": 1,
+                "unit_price": 39166.91,
+                "total_amount": 39166.91,
+                "discount_percentage": 20,
+                "discounted_total": 31333.53
+            },
+            {
+                "line_number": 3,
+                "product_id": 5062,
+                "product_title": "Product 5062",
+                "quantity": 2,
+                "unit_price": 30352.4,
+                "total_amount": 60704.8,
+                "discount_percentage": 5,
+                "discounted_total": 57669.56
+            }
+        ]
+    }
+]

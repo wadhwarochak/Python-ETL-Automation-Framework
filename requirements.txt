@@ -4,3 +4,8 @@ pymysql
 pyyaml
 pytest
 python-dotenv
+boto3
+pyarrow
+requests
+fastapi
+uvicorn

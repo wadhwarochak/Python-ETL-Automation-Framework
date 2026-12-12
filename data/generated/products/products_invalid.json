@@ -1,0 +1,26 @@
+[
+    {
+        "product_id": 900001,
+        "product_title": "",
+        "category": "Electronics",
+        "price": 1000,
+        "stock": 10,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 900002,
+        "product_title": "Negative Price Product",
+        "category": "Electronics",
+        "price": -500,
+        "stock": 10,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 900003,
+        "product_title": "Negative Stock Product",
+        "category": "Home",
+        "price": 500,
+        "stock": -10,
+        "brand": "HomePlus"
+    }
+]

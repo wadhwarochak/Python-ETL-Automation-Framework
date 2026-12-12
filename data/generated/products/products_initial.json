@@ -1,0 +1,2402 @@
+[
+    {
+        "product_id": 5001,
+        "product_title": "Product 5001",
+        "category": "Books",
+        "price": 14350.29,
+        "stock": 938,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5002,
+        "product_title": "Product 5002",
+        "category": "Clothing",
+        "price": 6219.61,
+        "stock": 873,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 5003,
+        "product_title": "Product 5003",
+        "category": "Sports",
+        "price": 8715.55,
+        "stock": 730,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5004,
+        "product_title": "Product 5004",
+        "category": "Electronics",
+        "price": 40544.61,
+        "stock": 990,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5005,
+        "product_title": "Product 5005",
+        "category": "Accessories",
+        "price": 17436.52,
+        "stock": 66,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5006,
+        "product_title": "Product 5006",
+        "category": "Books",
+        "price": 14589.08,
+        "stock": 307,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5007,
+        "product_title": "Product 5007",
+        "category": "Accessories",
+        "price": 35507.23,
+        "stock": 717,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5008,
+        "product_title": "Product 5008",
+        "category": "Clothing",
+        "price": 39705.45,
+        "stock": 520,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5009,
+        "product_title": "Product 5009",
+        "category": "Electronics",
+        "price": 49258.11,
+        "stock": 811,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5010,
+        "product_title": "Product 5010",
+        "category": "Clothing",
+        "price": 39539.62,
+        "stock": 26,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5011,
+        "product_title": "Product 5011",
+        "category": "Books",
+        "price": 28656.64,
+        "stock": 478,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5012,
+        "product_title": "Product 5012",
+        "category": "Clothing",
+        "price": 30636.22,
+        "stock": 88,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 5013,
+        "product_title": "Product 5013",
+        "category": "Home",
+        "price": 19968.18,
+        "stock": 734,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5014,
+        "product_title": "Product 5014",
+        "category": "Sports",
+        "price": 26332.21,
+        "stock": 787,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5015,
+        "product_title": "Product 5015",
+        "category": "Books",
+        "price": 3780.16,
+        "stock": 995,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5016,
+        "product_title": "Product 5016",
+        "category": "Accessories",
+        "price": 3800.83,
+        "stock": 477,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5017,
+        "product_title": "Product 5017",
+        "category": "Books",
+        "price": 17291.29,
+        "stock": 899,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5018,
+        "product_title": "Product 5018",
+        "category": "Accessories",
+        "price": 29430.52,
+        "stock": 786,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5019,
+        "product_title": "Product 5019",
+        "category": "Sports",
+        "price": 25192.9,
+        "stock": 889,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 5020,
+        "product_title": "Product 5020",
+        "category": "Electronics",
+        "price": 25953.3,
+        "stock": 311,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5021,
+        "product_title": "Product 5021",
+        "category": "Clothing",
+        "price": 16200.77,
+        "stock": 726,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5022,
+        "product_title": "Product 5022",
+        "category": "Home",
+        "price": 47379.41,
+        "stock": 531,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5023,
+        "product_title": "Product 5023",
+        "category": "Electronics",
+        "price": 12605.2,
+        "stock": 650,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5024,
+        "product_title": "Product 5024",
+        "category": "Home",
+        "price": 6346.0,
+        "stock": 310,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5025,
+        "product_title": "Product 5025",
+        "category": "Books",
+        "price": 4762.08,
+        "stock": 656,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5026,
+        "product_title": "Product 5026",
+        "category": "Books",
+        "price": 47086.19,
+        "stock": 157,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5027,
+        "product_title": "Product 5027",
+        "category": "Accessories",
+        "price": 31261.51,
+        "stock": 923,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5028,
+        "product_title": "Product 5028",
+        "category": "Home",
+        "price": 42142.25,
+        "stock": 577,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 5029,
+        "product_title": "Product 5029",
+        "category": "Electronics",
+        "price": 4153.02,
+        "stock": 971,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5030,
+        "product_title": "Product 5030",
+        "category": "Books",
+        "price": 13306.33,
+        "stock": 215,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5031,
+        "product_title": "Product 5031",
+        "category": "Sports",
+        "price": 30943.61,
+        "stock": 31,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5032,
+        "product_title": "Product 5032",
+        "category": "Accessories",
+        "price": 27324.32,
+        "stock": 657,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5033,
+        "product_title": "Product 5033",
+        "category": "Sports",
+        "price": 12319.41,
+        "stock": 826,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5034,
+        "product_title": "Product 5034",
+        "category": "Sports",
+        "price": 14941.95,
+        "stock": 74,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5035,
+        "product_title": "Product 5035",
+        "category": "Electronics",
+        "price": 7988.21,
+        "stock": 425,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5036,
+        "product_title": "Product 5036",
+        "category": "Sports",
+        "price": 10280.75,
+        "stock": 621,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5037,
+        "product_title": "Product 5037",
+        "category": "Home",
+        "price": 43088.11,
+        "stock": 326,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5038,
+        "product_title": "Product 5038",
+        "category": "Home",
+        "price": 48771.17,
+        "stock": 133,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5039,
+        "product_title": "Product 5039",
+        "category": "Books",
+        "price": 28126.4,
+        "stock": 326,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5040,
+        "product_title": "Product 5040",
+        "category": "Sports",
+        "price": 6213.84,
+        "stock": 460,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5041,
+        "product_title": "Product 5041",
+        "category": "Clothing",
+        "price": 4930.9,
+        "stock": 297,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5042,
+        "product_title": "Product 5042",
+        "category": "Books",
+        "price": 20964.92,
+        "stock": 985,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5043,
+        "product_title": "Product 5043",
+        "category": "Home",
+        "price": 46694.2,
+        "stock": 738,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5044,
+        "product_title": "Product 5044",
+        "category": "Clothing",
+        "price": 38179.76,
+        "stock": 510,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5045,
+        "product_title": "Product 5045",
+        "category": "Sports",
+        "price": 24988.11,
+        "stock": 315,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5046,
+        "product_title": "Product 5046",
+        "category": "Electronics",
+        "price": 4593.45,
+        "stock": 402,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5047,
+        "product_title": "Product 5047",
+        "category": "Sports",
+        "price": 48337.66,
+        "stock": 220,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5048,
+        "product_title": "Product 5048",
+        "category": "Home",
+        "price": 2528.04,
+        "stock": 288,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5049,
+        "product_title": "Product 5049",
+        "category": "Books",
+        "price": 44128.74,
+        "stock": 669,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5050,
+        "product_title": "Product 5050",
+        "category": "Sports",
+        "price": 14358.84,
+        "stock": 8,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 5051,
+        "product_title": "Product 5051",
+        "category": "Sports",
+        "price": 6783.35,
+        "stock": 270,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5052,
+        "product_title": "Product 5052",
+        "category": "Home",
+        "price": 38216.45,
+        "stock": 374,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 5053,
+        "product_title": "Product 5053",
+        "category": "Sports",
+        "price": 2652.77,
+        "stock": 575,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5054,
+        "product_title": "Product 5054",
+        "category": "Home",
+        "price": 27705.82,
+        "stock": 75,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5055,
+        "product_title": "Product 5055",
+        "category": "Books",
+        "price": 22572.68,
+        "stock": 563,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5056,
+        "product_title": "Product 5056",
+        "category": "Books",
+        "price": 34051.89,
+        "stock": 121,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5057,
+        "product_title": "Product 5057",
+        "category": "Electronics",
+        "price": 19755.8,
+        "stock": 813,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5058,
+        "product_title": "Product 5058",
+        "category": "Books",
+        "price": 46953.53,
+        "stock": 773,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5059,
+        "product_title": "Product 5059",
+        "category": "Clothing",
+        "price": 30162.9,
+        "stock": 411,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5060,
+        "product_title": "Product 5060",
+        "category": "Electronics",
+        "price": 2360.64,
+        "stock": 140,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5061,
+        "product_title": "Product 5061",
+        "category": "Home",
+        "price": 40217.9,
+        "stock": 531,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5062,
+        "product_title": "Product 5062",
+        "category": "Clothing",
+        "price": 30352.4,
+        "stock": 527,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5063,
+        "product_title": "Product 5063",
+        "category": "Home",
+        "price": 46575.3,
+        "stock": 326,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5064,
+        "product_title": "Product 5064",
+        "category": "Sports",
+        "price": 49531.73,
+        "stock": 757,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5065,
+        "product_title": "Product 5065",
+        "category": "Books",
+        "price": 16885.04,
+        "stock": 848,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5066,
+        "product_title": "Product 5066",
+        "category": "Books",
+        "price": 24543.35,
+        "stock": 576,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5067,
+        "product_title": "Product 5067",
+        "category": "Sports",
+        "price": 40805.87,
+        "stock": 377,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5068,
+        "product_title": "Product 5068",
+        "category": "Accessories",
+        "price": 5569.27,
+        "stock": 426,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5069,
+        "product_title": "Product 5069",
+        "category": "Home",
+        "price": 39858.07,
+        "stock": 742,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5070,
+        "product_title": "Product 5070",
+        "category": "Accessories",
+        "price": 1429.69,
+        "stock": 485,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5071,
+        "product_title": "Product 5071",
+        "category": "Accessories",
+        "price": 39166.91,
+        "stock": 794,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5072,
+        "product_title": "Product 5072",
+        "category": "Books",
+        "price": 11454.41,
+        "stock": 52,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5073,
+        "product_title": "Product 5073",
+        "category": "Sports",
+        "price": 8608.55,
+        "stock": 644,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5074,
+        "product_title": "Product 5074",
+        "category": "Books",
+        "price": 38752.85,
+        "stock": 389,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5075,
+        "product_title": "Product 5075",
+        "category": "Accessories",
+        "price": 12185.61,
+        "stock": 586,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5076,
+        "product_title": "Product 5076",
+        "category": "Electronics",
+        "price": 9620.14,
+        "stock": 451,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5077,
+        "product_title": "Product 5077",
+        "category": "Sports",
+        "price": 7656.42,
+        "stock": 707,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5078,
+        "product_title": "Product 5078",
+        "category": "Sports",
+        "price": 25140.79,
+        "stock": 626,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5079,
+        "product_title": "Product 5079",
+        "category": "Accessories",
+        "price": 36397.36,
+        "stock": 722,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5080,
+        "product_title": "Product 5080",
+        "category": "Books",
+        "price": 10446.35,
+        "stock": 332,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5081,
+        "product_title": "Product 5081",
+        "category": "Sports",
+        "price": 26321.31,
+        "stock": 321,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5082,
+        "product_title": "Product 5082",
+        "category": "Sports",
+        "price": 45615.0,
+        "stock": 350,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5083,
+        "product_title": "Product 5083",
+        "category": "Home",
+        "price": 33825.84,
+        "stock": 888,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5084,
+        "product_title": "Product 5084",
+        "category": "Accessories",
+        "price": 32201.12,
+        "stock": 709,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5085,
+        "product_title": "Product 5085",
+        "category": "Books",
+        "price": 24260.59,
+        "stock": 980,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5086,
+        "product_title": "Product 5086",
+        "category": "Home",
+        "price": 27948.52,
+        "stock": 230,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5087,
+        "product_title": "Product 5087",
+        "category": "Home",
+        "price": 35274.56,
+        "stock": 706,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5088,
+        "product_title": "Product 5088",
+        "category": "Sports",
+        "price": 15920.33,
+        "stock": 357,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5089,
+        "product_title": "Product 5089",
+        "category": "Accessories",
+        "price": 13745.53,
+        "stock": 124,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5090,
+        "product_title": "Product 5090",
+        "category": "Accessories",
+        "price": 27205.22,
+        "stock": 917,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5091,
+        "product_title": "Product 5091",
+        "category": "Home",
+        "price": 47734.98,
+        "stock": 823,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5092,
+        "product_title": "Product 5092",
+        "category": "Home",
+        "price": 2199.12,
+        "stock": 978,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5093,
+        "product_title": "Product 5093",
+        "category": "Electronics",
+        "price": 17383.54,
+        "stock": 452,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5094,
+        "product_title": "Product 5094",
+        "category": "Home",
+        "price": 37392.19,
+        "stock": 219,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5095,
+        "product_title": "Product 5095",
+        "category": "Books",
+        "price": 13629.52,
+        "stock": 575,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5096,
+        "product_title": "Product 5096",
+        "category": "Home",
+        "price": 6949.92,
+        "stock": 630,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5097,
+        "product_title": "Product 5097",
+        "category": "Books",
+        "price": 12040.18,
+        "stock": 51,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5098,
+        "product_title": "Product 5098",
+        "category": "Books",
+        "price": 11361.02,
+        "stock": 238,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 5099,
+        "product_title": "Product 5099",
+        "category": "Electronics",
+        "price": 20723.74,
+        "stock": 734,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5100,
+        "product_title": "Product 5100",
+        "category": "Electronics",
+        "price": 34091.48,
+        "stock": 140,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 5101,
+        "product_title": "Product 5101",
+        "category": "Books",
+        "price": 48897.74,
+        "stock": 161,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5102,
+        "product_title": "Product 5102",
+        "category": "Accessories",
+        "price": 46758.1,
+        "stock": 899,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5103,
+        "product_title": "Product 5103",
+        "category": "Sports",
+        "price": 32561.88,
+        "stock": 774,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5104,
+        "product_title": "Product 5104",
+        "category": "Home",
+        "price": 14342.23,
+        "stock": 60,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 5105,
+        "product_title": "Product 5105",
+        "category": "Accessories",
+        "price": 28749.25,
+        "stock": 547,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5106,
+        "product_title": "Product 5106",
+        "category": "Accessories",
+        "price": 42531.62,
+        "stock": 38,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5107,
+        "product_title": "Product 5107",
+        "category": "Sports",
+        "price": 44124.02,
+        "stock": 180,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 5108,
+        "product_title": "Product 5108",
+        "category": "Sports",
+        "price": 39419.24,
+        "stock": 190,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5109,
+        "product_title": "Product 5109",
+        "category": "Home",
+        "price": 43849.48,
+        "stock": 9,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5110,
+        "product_title": "Product 5110",
+        "category": "Books",
+        "price": 30178.87,
+        "stock": 950,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5111,
+        "product_title": "Product 5111",
+        "category": "Home",
+        "price": 22772.02,
+        "stock": 656,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5112,
+        "product_title": "Product 5112",
+        "category": "Books",
+        "price": 24746.23,
+        "stock": 961,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5113,
+        "product_title": "Product 5113",
+        "category": "Books",
+        "price": 23454.24,
+        "stock": 197,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 5114,
+        "product_title": "Product 5114",
+        "category": "Home",
+        "price": 8208.46,
+        "stock": 469,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5115,
+        "product_title": "Product 5115",
+        "category": "Home",
+        "price": 35958.05,
+        "stock": 14,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5116,
+        "product_title": "Product 5116",
+        "category": "Home",
+        "price": 39559.31,
+        "stock": 581,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5117,
+        "product_title": "Product 5117",
+        "category": "Clothing",
+        "price": 8857.2,
+        "stock": 876,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5118,
+        "product_title": "Product 5118",
+        "category": "Sports",
+        "price": 41366.79,
+        "stock": 527,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5119,
+        "product_title": "Product 5119",
+        "category": "Electronics",
+        "price": 20101.58,
+        "stock": 97,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5120,
+        "product_title": "Product 5120",
+        "category": "Clothing",
+        "price": 23924.96,
+        "stock": 958,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5121,
+        "product_title": "Product 5121",
+        "category": "Electronics",
+        "price": 13113.19,
+        "stock": 241,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5122,
+        "product_title": "Product 5122",
+        "category": "Home",
+        "price": 47706.34,
+        "stock": 309,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5123,
+        "product_title": "Product 5123",
+        "category": "Accessories",
+        "price": 28686.58,
+        "stock": 267,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5124,
+        "product_title": "Product 5124",
+        "category": "Home",
+        "price": 34669.15,
+        "stock": 63,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5125,
+        "product_title": "Product 5125",
+        "category": "Electronics",
+        "price": 23323.21,
+        "stock": 163,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5126,
+        "product_title": "Product 5126",
+        "category": "Accessories",
+        "price": 25175.77,
+        "stock": 916,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5127,
+        "product_title": "Product 5127",
+        "category": "Home",
+        "price": 34545.49,
+        "stock": 654,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5128,
+        "product_title": "Product 5128",
+        "category": "Home",
+        "price": 30769.81,
+        "stock": 224,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5129,
+        "product_title": "Product 5129",
+        "category": "Sports",
+        "price": 7743.96,
+        "stock": 765,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5130,
+        "product_title": "Product 5130",
+        "category": "Home",
+        "price": 20850.7,
+        "stock": 562,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5131,
+        "product_title": "Product 5131",
+        "category": "Books",
+        "price": 40119.55,
+        "stock": 845,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5132,
+        "product_title": "Product 5132",
+        "category": "Clothing",
+        "price": 34049.06,
+        "stock": 610,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 5133,
+        "product_title": "Product 5133",
+        "category": "Books",
+        "price": 22392.72,
+        "stock": 720,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5134,
+        "product_title": "Product 5134",
+        "category": "Electronics",
+        "price": 45870.51,
+        "stock": 114,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 5135,
+        "product_title": "Product 5135",
+        "category": "Books",
+        "price": 45154.12,
+        "stock": 207,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5136,
+        "product_title": "Product 5136",
+        "category": "Books",
+        "price": 7577.63,
+        "stock": 335,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5137,
+        "product_title": "Product 5137",
+        "category": "Sports",
+        "price": 5900.38,
+        "stock": 210,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5138,
+        "product_title": "Product 5138",
+        "category": "Books",
+        "price": 24492.52,
+        "stock": 920,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5139,
+        "product_title": "Product 5139",
+        "category": "Sports",
+        "price": 40453.73,
+        "stock": 464,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5140,
+        "product_title": "Product 5140",
+        "category": "Books",
+        "price": 20829.69,
+        "stock": 577,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 5141,
+        "product_title": "Product 5141",
+        "category": "Books",
+        "price": 23172.68,
+        "stock": 826,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5142,
+        "product_title": "Product 5142",
+        "category": "Accessories",
+        "price": 1186.35,
+        "stock": 260,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 5143,
+        "product_title": "Product 5143",
+        "category": "Accessories",
+        "price": 10973.28,
+        "stock": 74,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 5144,
+        "product_title": "Product 5144",
+        "category": "Sports",
+        "price": 17291.99,
+        "stock": 65,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5145,
+        "product_title": "Product 5145",
+        "category": "Electronics",
+        "price": 46735.68,
+        "stock": 70,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5146,
+        "product_title": "Product 5146",
+        "category": "Electronics",
+        "price": 14425.83,
+        "stock": 184,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5147,
+        "product_title": "Product 5147",
+        "category": "Accessories",
+        "price": 48918.83,
+        "stock": 661,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5148,
+        "product_title": "Product 5148",
+        "category": "Home",
+        "price": 49643.54,
+        "stock": 391,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5149,
+        "product_title": "Product 5149",
+        "category": "Sports",
+        "price": 18844.71,
+        "stock": 699,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5150,
+        "product_title": "Product 5150",
+        "category": "Books",
+        "price": 6736.19,
+        "stock": 880,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5151,
+        "product_title": "Product 5151",
+        "category": "Electronics",
+        "price": 9005.83,
+        "stock": 550,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5152,
+        "product_title": "Product 5152",
+        "category": "Books",
+        "price": 6454.62,
+        "stock": 228,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 5153,
+        "product_title": "Product 5153",
+        "category": "Electronics",
+        "price": 48926.69,
+        "stock": 474,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5154,
+        "product_title": "Product 5154",
+        "category": "Accessories",
+        "price": 27267.82,
+        "stock": 544,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5155,
+        "product_title": "Product 5155",
+        "category": "Clothing",
+        "price": 12450.85,
+        "stock": 354,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5156,
+        "product_title": "Product 5156",
+        "category": "Home",
+        "price": 9505.17,
+        "stock": 896,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5157,
+        "product_title": "Product 5157",
+        "category": "Electronics",
+        "price": 1707.64,
+        "stock": 676,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5158,
+        "product_title": "Product 5158",
+        "category": "Books",
+        "price": 38326.07,
+        "stock": 904,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 5159,
+        "product_title": "Product 5159",
+        "category": "Clothing",
+        "price": 10383.47,
+        "stock": 103,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5160,
+        "product_title": "Product 5160",
+        "category": "Electronics",
+        "price": 22377.41,
+        "stock": 688,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5161,
+        "product_title": "Product 5161",
+        "category": "Electronics",
+        "price": 12312.23,
+        "stock": 45,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5162,
+        "product_title": "Product 5162",
+        "category": "Sports",
+        "price": 11793.53,
+        "stock": 222,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 5163,
+        "product_title": "Product 5163",
+        "category": "Clothing",
+        "price": 25244.4,
+        "stock": 296,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5164,
+        "product_title": "Product 5164",
+        "category": "Accessories",
+        "price": 28847.91,
+        "stock": 591,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5165,
+        "product_title": "Product 5165",
+        "category": "Accessories",
+        "price": 40937.29,
+        "stock": 242,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5166,
+        "product_title": "Product 5166",
+        "category": "Clothing",
+        "price": 49286.21,
+        "stock": 533,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5167,
+        "product_title": "Product 5167",
+        "category": "Sports",
+        "price": 15095.0,
+        "stock": 62,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5168,
+        "product_title": "Product 5168",
+        "category": "Books",
+        "price": 43997.72,
+        "stock": 933,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5169,
+        "product_title": "Product 5169",
+        "category": "Accessories",
+        "price": 33969.63,
+        "stock": 569,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5170,
+        "product_title": "Product 5170",
+        "category": "Electronics",
+        "price": 48617.28,
+        "stock": 964,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5171,
+        "product_title": "Product 5171",
+        "category": "Accessories",
+        "price": 19119.62,
+        "stock": 537,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5172,
+        "product_title": "Product 5172",
+        "category": "Accessories",
+        "price": 20874.6,
+        "stock": 152,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5173,
+        "product_title": "Product 5173",
+        "category": "Sports",
+        "price": 9275.56,
+        "stock": 550,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5174,
+        "product_title": "Product 5174",
+        "category": "Clothing",
+        "price": 42482.11,
+        "stock": 307,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5175,
+        "product_title": "Product 5175",
+        "category": "Clothing",
+        "price": 40308.23,
+        "stock": 936,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 5176,
+        "product_title": "Product 5176",
+        "category": "Books",
+        "price": 20692.61,
+        "stock": 426,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5177,
+        "product_title": "Product 5177",
+        "category": "Books",
+        "price": 6791.23,
+        "stock": 248,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5178,
+        "product_title": "Product 5178",
+        "category": "Clothing",
+        "price": 16580.12,
+        "stock": 80,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5179,
+        "product_title": "Product 5179",
+        "category": "Home",
+        "price": 4713.95,
+        "stock": 741,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5180,
+        "product_title": "Product 5180",
+        "category": "Electronics",
+        "price": 13496.23,
+        "stock": 689,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5181,
+        "product_title": "Product 5181",
+        "category": "Books",
+        "price": 2073.42,
+        "stock": 74,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5182,
+        "product_title": "Product 5182",
+        "category": "Books",
+        "price": 36242.83,
+        "stock": 572,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5183,
+        "product_title": "Product 5183",
+        "category": "Sports",
+        "price": 10523.57,
+        "stock": 928,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5184,
+        "product_title": "Product 5184",
+        "category": "Home",
+        "price": 47855.29,
+        "stock": 15,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5185,
+        "product_title": "Product 5185",
+        "category": "Clothing",
+        "price": 48107.67,
+        "stock": 120,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5186,
+        "product_title": "Product 5186",
+        "category": "Sports",
+        "price": 45730.62,
+        "stock": 712,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5187,
+        "product_title": "Product 5187",
+        "category": "Accessories",
+        "price": 10305.21,
+        "stock": 937,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5188,
+        "product_title": "Product 5188",
+        "category": "Books",
+        "price": 16148.59,
+        "stock": 289,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5189,
+        "product_title": "Product 5189",
+        "category": "Sports",
+        "price": 26729.14,
+        "stock": 367,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5190,
+        "product_title": "Product 5190",
+        "category": "Home",
+        "price": 18046.27,
+        "stock": 903,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5191,
+        "product_title": "Product 5191",
+        "category": "Sports",
+        "price": 5020.55,
+        "stock": 739,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5192,
+        "product_title": "Product 5192",
+        "category": "Home",
+        "price": 45725.09,
+        "stock": 379,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5193,
+        "product_title": "Product 5193",
+        "category": "Sports",
+        "price": 2381.2,
+        "stock": 884,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5194,
+        "product_title": "Product 5194",
+        "category": "Accessories",
+        "price": 7381.54,
+        "stock": 267,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5195,
+        "product_title": "Product 5195",
+        "category": "Books",
+        "price": 28999.23,
+        "stock": 427,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5196,
+        "product_title": "Product 5196",
+        "category": "Clothing",
+        "price": 9889.97,
+        "stock": 235,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5197,
+        "product_title": "Product 5197",
+        "category": "Books",
+        "price": 41684.8,
+        "stock": 511,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5198,
+        "product_title": "Product 5198",
+        "category": "Accessories",
+        "price": 47178.88,
+        "stock": 345,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5199,
+        "product_title": "Product 5199",
+        "category": "Sports",
+        "price": 48328.76,
+        "stock": 657,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5200,
+        "product_title": "Product 5200",
+        "category": "Sports",
+        "price": 23095.37,
+        "stock": 750,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5201,
+        "product_title": "Product 5201",
+        "category": "Clothing",
+        "price": 7083.93,
+        "stock": 559,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5202,
+        "product_title": "Product 5202",
+        "category": "Clothing",
+        "price": 45853.28,
+        "stock": 555,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5203,
+        "product_title": "Product 5203",
+        "category": "Electronics",
+        "price": 26244.83,
+        "stock": 859,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 5204,
+        "product_title": "Product 5204",
+        "category": "Accessories",
+        "price": 2520.87,
+        "stock": 6,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5205,
+        "product_title": "Product 5205",
+        "category": "Clothing",
+        "price": 42142.98,
+        "stock": 236,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 5206,
+        "product_title": "Product 5206",
+        "category": "Accessories",
+        "price": 7636.38,
+        "stock": 223,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5207,
+        "product_title": "Product 5207",
+        "category": "Sports",
+        "price": 18722.71,
+        "stock": 632,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5208,
+        "product_title": "Product 5208",
+        "category": "Accessories",
+        "price": 46701.8,
+        "stock": 934,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5209,
+        "product_title": "Product 5209",
+        "category": "Accessories",
+        "price": 24443.93,
+        "stock": 6,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5210,
+        "product_title": "Product 5210",
+        "category": "Books",
+        "price": 20625.79,
+        "stock": 17,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5211,
+        "product_title": "Product 5211",
+        "category": "Accessories",
+        "price": 13809.56,
+        "stock": 1000,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5212,
+        "product_title": "Product 5212",
+        "category": "Electronics",
+        "price": 25160.58,
+        "stock": 714,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5213,
+        "product_title": "Product 5213",
+        "category": "Sports",
+        "price": 40327.77,
+        "stock": 931,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5214,
+        "product_title": "Product 5214",
+        "category": "Electronics",
+        "price": 45910.64,
+        "stock": 536,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5215,
+        "product_title": "Product 5215",
+        "category": "Clothing",
+        "price": 9677.41,
+        "stock": 539,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5216,
+        "product_title": "Product 5216",
+        "category": "Home",
+        "price": 13439.5,
+        "stock": 406,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 5217,
+        "product_title": "Product 5217",
+        "category": "Home",
+        "price": 47968.96,
+        "stock": 470,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5218,
+        "product_title": "Product 5218",
+        "category": "Clothing",
+        "price": 49512.63,
+        "stock": 231,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5219,
+        "product_title": "Product 5219",
+        "category": "Accessories",
+        "price": 41420.3,
+        "stock": 82,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5220,
+        "product_title": "Product 5220",
+        "category": "Accessories",
+        "price": 38003.33,
+        "stock": 95,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5221,
+        "product_title": "Product 5221",
+        "category": "Sports",
+        "price": 18920.76,
+        "stock": 487,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 5222,
+        "product_title": "Product 5222",
+        "category": "Accessories",
+        "price": 571.56,
+        "stock": 175,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 5223,
+        "product_title": "Product 5223",
+        "category": "Sports",
+        "price": 42281.96,
+        "stock": 660,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5224,
+        "product_title": "Product 5224",
+        "category": "Books",
+        "price": 48868.73,
+        "stock": 997,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 5225,
+        "product_title": "Product 5225",
+        "category": "Books",
+        "price": 45965.7,
+        "stock": 235,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5226,
+        "product_title": "Product 5226",
+        "category": "Accessories",
+        "price": 44388.96,
+        "stock": 486,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5227,
+        "product_title": "Product 5227",
+        "category": "Electronics",
+        "price": 46215.55,
+        "stock": 700,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5228,
+        "product_title": "Product 5228",
+        "category": "Books",
+        "price": 28219.14,
+        "stock": 33,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5229,
+        "product_title": "Product 5229",
+        "category": "Home",
+        "price": 881.34,
+        "stock": 212,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5230,
+        "product_title": "Product 5230",
+        "category": "Clothing",
+        "price": 37637.5,
+        "stock": 729,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5231,
+        "product_title": "Product 5231",
+        "category": "Electronics",
+        "price": 15033.92,
+        "stock": 577,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5232,
+        "product_title": "Product 5232",
+        "category": "Books",
+        "price": 41749.06,
+        "stock": 398,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5233,
+        "product_title": "Product 5233",
+        "category": "Books",
+        "price": 16653.32,
+        "stock": 773,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5234,
+        "product_title": "Product 5234",
+        "category": "Clothing",
+        "price": 39545.85,
+        "stock": 705,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5235,
+        "product_title": "Product 5235",
+        "category": "Electronics",
+        "price": 25089.56,
+        "stock": 997,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5236,
+        "product_title": "Product 5236",
+        "category": "Electronics",
+        "price": 4974.52,
+        "stock": 237,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 5237,
+        "product_title": "Product 5237",
+        "category": "Home",
+        "price": 30297.92,
+        "stock": 628,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5238,
+        "product_title": "Product 5238",
+        "category": "Sports",
+        "price": 48449.13,
+        "stock": 334,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 5239,
+        "product_title": "Product 5239",
+        "category": "Accessories",
+        "price": 13739.02,
+        "stock": 461,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5240,
+        "product_title": "Product 5240",
+        "category": "Clothing",
+        "price": 17854.98,
+        "stock": 963,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5241,
+        "product_title": "Product 5241",
+        "category": "Sports",
+        "price": 9368.32,
+        "stock": 599,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5242,
+        "product_title": "Product 5242",
+        "category": "Sports",
+        "price": 4376.14,
+        "stock": 633,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5243,
+        "product_title": "Product 5243",
+        "category": "Clothing",
+        "price": 35684.12,
+        "stock": 84,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5244,
+        "product_title": "Product 5244",
+        "category": "Clothing",
+        "price": 19062.0,
+        "stock": 802,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5245,
+        "product_title": "Product 5245",
+        "category": "Clothing",
+        "price": 37008.8,
+        "stock": 324,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5246,
+        "product_title": "Product 5246",
+        "category": "Electronics",
+        "price": 4666.87,
+        "stock": 965,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5247,
+        "product_title": "Product 5247",
+        "category": "Sports",
+        "price": 18059.88,
+        "stock": 276,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 5248,
+        "product_title": "Product 5248",
+        "category": "Clothing",
+        "price": 4456.13,
+        "stock": 441,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5249,
+        "product_title": "Product 5249",
+        "category": "Books",
+        "price": 27781.53,
+        "stock": 417,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 5250,
+        "product_title": "Product 5250",
+        "category": "Electronics",
+        "price": 4571.98,
+        "stock": 567,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 5251,
+        "product_title": "Product 5251",
+        "category": "Books",
+        "price": 29942.39,
+        "stock": 332,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5252,
+        "product_title": "Product 5252",
+        "category": "Electronics",
+        "price": 14663.18,
+        "stock": 397,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 5253,
+        "product_title": "Product 5253",
+        "category": "Accessories",
+        "price": 45066.69,
+        "stock": 926,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5254,
+        "product_title": "Product 5254",
+        "category": "Books",
+        "price": 26103.12,
+        "stock": 701,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5255,
+        "product_title": "Product 5255",
+        "category": "Clothing",
+        "price": 7028.12,
+        "stock": 308,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5256,
+        "product_title": "Product 5256",
+        "category": "Sports",
+        "price": 7382.15,
+        "stock": 171,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5257,
+        "product_title": "Product 5257",
+        "category": "Home",
+        "price": 21113.01,
+        "stock": 495,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 5258,
+        "product_title": "Product 5258",
+        "category": "Home",
+        "price": 12659.82,
+        "stock": 252,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5259,
+        "product_title": "Product 5259",
+        "category": "Accessories",
+        "price": 24840.54,
+        "stock": 631,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5260,
+        "product_title": "Product 5260",
+        "category": "Sports",
+        "price": 5437.92,
+        "stock": 311,
+        "brand": "NovaTech"
+    },
+    {
+        "product_id": 5261,
+        "product_title": "Product 5261",
+        "category": "Sports",
+        "price": 16677.64,
+        "stock": 635,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5262,
+        "product_title": "Product 5262",
+        "category": "Home",
+        "price": 22067.12,
+        "stock": 440,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5263,
+        "product_title": "Product 5263",
+        "category": "Books",
+        "price": 6892.61,
+        "stock": 328,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5264,
+        "product_title": "Product 5264",
+        "category": "Accessories",
+        "price": 10122.49,
+        "stock": 321,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5265,
+        "product_title": "Product 5265",
+        "category": "Sports",
+        "price": 48439.39,
+        "stock": 298,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5266,
+        "product_title": "Product 5266",
+        "category": "Accessories",
+        "price": 31681.83,
+        "stock": 990,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5267,
+        "product_title": "Product 5267",
+        "category": "Clothing",
+        "price": 16361.72,
+        "stock": 287,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5268,
+        "product_title": "Product 5268",
+        "category": "Home",
+        "price": 5783.0,
+        "stock": 577,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5269,
+        "product_title": "Product 5269",
+        "category": "Books",
+        "price": 49863.52,
+        "stock": 184,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5270,
+        "product_title": "Product 5270",
+        "category": "Books",
+        "price": 1443.11,
+        "stock": 744,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5271,
+        "product_title": "Product 5271",
+        "category": "Accessories",
+        "price": 10561.45,
+        "stock": 816,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5272,
+        "product_title": "Product 5272",
+        "category": "Accessories",
+        "price": 3551.02,
+        "stock": 868,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5273,
+        "product_title": "Product 5273",
+        "category": "Accessories",
+        "price": 25015.23,
+        "stock": 648,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5274,
+        "product_title": "Product 5274",
+        "category": "Clothing",
+        "price": 12708.82,
+        "stock": 157,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5275,
+        "product_title": "Product 5275",
+        "category": "Sports",
+        "price": 39474.93,
+        "stock": 75,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5276,
+        "product_title": "Product 5276",
+        "category": "Books",
+        "price": 24013.81,
+        "stock": 410,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5277,
+        "product_title": "Product 5277",
+        "category": "Books",
+        "price": 46182.44,
+        "stock": 890,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5278,
+        "product_title": "Product 5278",
+        "category": "Sports",
+        "price": 27227.9,
+        "stock": 809,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5279,
+        "product_title": "Product 5279",
+        "category": "Accessories",
+        "price": 44785.53,
+        "stock": 549,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5280,
+        "product_title": "Product 5280",
+        "category": "Accessories",
+        "price": 45728.62,
+        "stock": 111,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5281,
+        "product_title": "Product 5281",
+        "category": "Accessories",
+        "price": 33268.22,
+        "stock": 170,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5282,
+        "product_title": "Product 5282",
+        "category": "Books",
+        "price": 2310.41,
+        "stock": 660,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5283,
+        "product_title": "Product 5283",
+        "category": "Accessories",
+        "price": 20040.93,
+        "stock": 770,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5284,
+        "product_title": "Product 5284",
+        "category": "Sports",
+        "price": 5386.63,
+        "stock": 100,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5285,
+        "product_title": "Product 5285",
+        "category": "Clothing",
+        "price": 25582.74,
+        "stock": 531,
+        "brand": "AlphaGear"
+    },
+    {
+        "product_id": 5286,
+        "product_title": "Product 5286",
+        "category": "Books",
+        "price": 34414.45,
+        "stock": 226,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5287,
+        "product_title": "Product 5287",
+        "category": "Home",
+        "price": 19617.6,
+        "stock": 790,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5288,
+        "product_title": "Product 5288",
+        "category": "Books",
+        "price": 34552.82,
+        "stock": 154,
+        "brand": "HomePlus"
+    },
+    {
+        "product_id": 5289,
+        "product_title": "Product 5289",
+        "category": "Electronics",
+        "price": 24190.28,
+        "stock": 302,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5290,
+        "product_title": "Product 5290",
+        "category": "Electronics",
+        "price": 5891.86,
+        "stock": 963,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5291,
+        "product_title": "Product 5291",
+        "category": "Clothing",
+        "price": 17481.6,
+        "stock": 351,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5292,
+        "product_title": "Product 5292",
+        "category": "Clothing",
+        "price": 26103.63,
+        "stock": 356,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5293,
+        "product_title": "Product 5293",
+        "category": "Electronics",
+        "price": 21964.48,
+        "stock": 713,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5294,
+        "product_title": "Product 5294",
+        "category": "Home",
+        "price": 3452.0,
+        "stock": 45,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5295,
+        "product_title": "Product 5295",
+        "category": "Electronics",
+        "price": 1227.0,
+        "stock": 351,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5296,
+        "product_title": "Product 5296",
+        "category": "Electronics",
+        "price": 33889.25,
+        "stock": 168,
+        "brand": "PrimeStore"
+    },
+    {
+        "product_id": 5297,
+        "product_title": "Product 5297",
+        "category": "Clothing",
+        "price": 25848.1,
+        "stock": 565,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5298,
+        "product_title": "Product 5298",
+        "category": "Home",
+        "price": 28036.46,
+        "stock": 981,
+        "brand": "FitPro"
+    },
+    {
+        "product_id": 5299,
+        "product_title": "Product 5299",
+        "category": "Clothing",
+        "price": 39908.01,
+        "stock": 644,
+        "brand": "UrbanStyle"
+    },
+    {
+        "product_id": 5300,
+        "product_title": "Product 5300",
+        "category": "Clothing",
+        "price": 32059.9,
+        "stock": 442,
+        "brand": "FitPro"
+    }
+]
